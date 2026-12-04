@@ -1,0 +1,21 @@
+{
+  "name": "xeno-robot-lab",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "start": "python3 -m http.server 8099 --bind 127.0.0.1"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.4.4",
+    "@gltf-transform/core": "^4.2.0",
+    "@gltf-transform/extensions": "^4.2.0",
+    "@gltf-transform/functions": "^4.2.0",
+    "electron": "^33.4.11",
+    "meshoptimizer": "^0.24.0",
+    "playwright": "^1.55.0"
+  }
+}

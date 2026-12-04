@@ -1,0 +1,26 @@
+---- vis / ericw-tools 2.0.0-alpha11 ----
+
+--- Options Summary ---
+    "fast" was set to "1" (from command line)
+
+LoadBSPFile: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.bsp'
+BSP is version Quake II BSP IBSP:38
+WARNING: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.bsp' is not a child of 'maps'; gamedir can't be automatically determined.
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays'
+WARNING: failed to find basedir '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/baseq2'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+Loading extended texinfo flags from /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.texinfo.json...
+   301 clusters
+   690 portals
+Calculating Base Vis:
+Calculating Full Vis:
+Expanding clusters...
+average clusters visible: 131
+c_noclip: 0
+c_chains: 0
+visdatasize:11029  compressed from 11438
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.bsp as Quake II BSP IBSP:38
+0.07s elapsed
+
+

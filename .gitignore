@@ -1,0 +1,9 @@
+tools/voices/models/
+tools/voices/.venv/
+tools/krobarr/work/
+dist/
+build/
+tools/ktx/
+node_modules/
+shots/
+tools/**/*.bsp

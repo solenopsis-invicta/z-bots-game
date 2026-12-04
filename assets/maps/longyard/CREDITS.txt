@@ -1,0 +1,7 @@
+Longest Yard of Chaos (Q3DM17 Redux by Skies912) -- from Quetoo (github.com/jdolan/quetoo-data),
+licensed CC BY-SA 3.0 (LICENSE-map.txt). This retextured build is a derivative and is shared under the same license.
+Materials: Poly Haven (polyhaven.com), CC0. Hazard stripes, lamp panels and sky: procedural, made for this game.
+
+Sky (assets/maps/longyard/env): NASA/Goddard Space Flight Center Scientific Visualization Studio,
+"Deep Star Maps 2020" (https://svs.gsfc.nasa.gov/4851/). Gaia DR2: ESA/Gaia/DPAC.
+Converted to a cube map (exposure, colour, orientation) by tools/arenas/starsky.mjs.

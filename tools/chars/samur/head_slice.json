@@ -1,0 +1,30 @@
+{
+  "shape": "cone",
+  "center": [
+    0,
+    0.67,
+    -0.17
+  ],
+  "cone": {
+    "height": 0.9,
+    "rTop": 0.42,
+    "rBottom": 0.32,
+    "sx": 1,
+    "sz": 1.25,
+    "tiltX": 0,
+    "tiltZ": 0,
+    "yaw": 0
+  },
+  "radius": 0.4,
+  "scale": [
+    1,
+    1,
+    1
+  ],
+  "pivot": [
+    0,
+    0.13,
+    -0.15
+  ],
+  "snapParts": 0
+}

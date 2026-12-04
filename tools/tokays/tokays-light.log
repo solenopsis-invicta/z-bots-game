@@ -1,0 +1,111 @@
+---- light / ericw-tools 2.0.0-alpha11 ----
+LoadBSPFile: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.bsp'
+BSP is version Quake II BSP IBSP:38
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/game'
+using basedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+Loading extended texinfo flags from /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.texinfo.json...
+Loading extended content flags from /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.content.json...
+274 entities read, 108 are lights.
+
+--- Options Summary ---
+    "gamedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/game" (from command line)
+    "basedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays" (from command line)
+    "range" was set to "1.000000" (from game target)
+    "light" was set to "18.000000" (from map)
+    "minlight_color" was set to "170 150 130" (from map)
+    "dirt" was set to "1" (from map)
+    "dirtdepth" was set to "96.000000" (from map)
+    "dirtscale" was set to "1.500000" (from map)
+    "minlight_dirt" was set to "1" (from command line)
+    "bounce" was set to "1" (from game target)
+    "bouncestyled" was set to "1" (from game target)
+    "bouncescale" was set to "0.850000" (from game target)
+    "bouncecolorscale" was set to "0.500000" (from game target)
+    "surflightscale" was set to "0.650000" (from game target)
+    "surflightskyscale" was set to "0.650000" (from game target)
+    "sunlight" was set to "170.000000" (from map)
+    "sunlight_color" was set to "255 196 150" (from map)
+    "sunlight2" was set to "60.000000" (from map)
+    "sunlight2_color" was set to "150 140 135" (from map)
+    "sunlight_dirt" was set to "1.000000" (from command line)
+    "sunlight2_dirt" was set to "1.000000" (from command line)
+    "sunlight_mangle" was set to "0.52654076 0.3686878 -0.76604444" (from map)
+    "surflight_radiosity" was set to "1" (from game target)
+
+Embree_TraceInit: Embree version: 4.4.0
+Embree_TraceInit: 
+	21 sky faces
+	7085 solid faces
+	8 filtered faces
+	0 shadow-casting skip faces
+SetupLights: 108 initial lights
+SetupLights: 108 after surface lights
+SetupLights: 108 after jittering
+WARNING: couldn't nudge light out of solid at 584 0 8
+WARNING: couldn't nudge light out of solid at 584 -128 8
+WARNING: couldn't nudge light out of solid at 768 -8 8
+WARNING: couldn't nudge light out of solid at 768 -120 8
+WARNING: couldn't nudge light out of solid at 896 -8 8
+WARNING: couldn't nudge light out of solid at 896 -120 8
+WARNING: couldn't nudge light out of solid at 1024 -120 8
+WARNING: couldn't nudge light out of solid at 1024 -8 8
+WARNING: couldn't nudge light out of solid at 1408 -704 472
+Final count: 108 lights, 66 suns in use.
+       48 dirtmap vectors
+WARNING: surface light 'war/lamp' at [849.7143 491 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [879.2925 432.64044 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [863.6191 458.66666 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [897.5782 396.64044 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [630 584 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1180 56 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1608 -196 896] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1610.6666 -157.33333 896] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1608 -64 896] has 0 intensity.
+WARNING: surface light 'war/lamp' at [612 584 896] has 0 intensity.
+WARNING: surface light 'war/lamp' at [685.3333 586.6667 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1212 120 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [696 584 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [668 584 896] has 0 intensity.
+WARNING: surface light 'war/lamp' at [696 584 896] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1188 -200 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1156 -136 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [795.90375 -658.0481 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [696 584 640] has 0 intensity.
+WARNING: surface light 'war/lamp' at [746.5383 -682.7308 122.666664] has 0 intensity.
+WARNING: surface light 'war/lamp' at [712 -700 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [384 -416 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [384 -464 125.333336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [384 -504 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [516 -674 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1400 192 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [632 584 640] has 0 intensity.
+WARNING: surface light 'war/lamp' at [758.6762 556.66187 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [814.63556 531.3489 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [826.3005 522.84973 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1464 192 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [814.63556 526.01556 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [505.92477 548.9624 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [554.96704 576.15015 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [566.2253 579.1126 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [450.66666 524 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [421.4986 473.64798 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [394.2857 420 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [428.74057 492.71497 256] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1400 -320 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [570.6667 -701.3333 125.333336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [456 -644 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1464 -320 124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [437.55542 505.314 256] has 0 intensity.
+0 surface light points in use.
+map uses color: true
+lightmap size (total): 1907772
+Lighting Completed.
+
+0 switchable light styles (32 max)
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.bsp as Quake II BSP IBSP:38
+50.957s seconds elapsed
+0 empty lightmaps
+
+

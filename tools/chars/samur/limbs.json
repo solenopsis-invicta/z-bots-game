@@ -1,0 +1,49 @@
+{
+  "arms": {
+    "axisY": 0.17,
+    "axisZ": -0.34,
+    "cutX": 0.355,
+    "drumRadius": 0.12,
+    "blockRadius": 0.24,
+    "maxTopY": 0.33,
+    "maxCentroidY": 0.27,
+    "legGuard": [
+      {
+        "maxAbsX": 0.5,
+        "maxY": -0.27
+      },
+      {
+        "maxAbsX": 0.7,
+        "maxY": -0.55
+      }
+    ],
+    "elbow": {
+      "x": 0.565,
+      "y": -0.165,
+      "z": -0.15,
+      "axis": 2,
+      "value": -0.15,
+      "s": 1,
+      "yMax": 0.0,
+      "twist": "z",
+      "freeBeyond": 0.0
+    },
+    "head": [],
+    "body": []
+  },
+  "legs": {
+    "axisY": -0.28,
+    "axisZ": -0.325,
+    "cutX": 0.12,
+    "topY": -0.24,
+    "lowY": -0.5,
+    "drumRadius": 0.15,
+    "knee": {
+      "x": 0.28,
+      "y": -0.56,
+      "z": -0.08
+    },
+    "leg": [],
+    "body": []
+  }
+}

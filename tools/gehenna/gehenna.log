@@ -1,0 +1,176 @@
+---- qbsp / ericw-tools 2.0.0-alpha11 ----
+
+--- Options Summary ---
+    "gamedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/game" (from command line)
+    "basedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna" (from command line)
+    "q2bsp" was set to "1" (from command line)
+    "chop" was set to "1" (from game target)
+    "maxedges" was set to "0" (from game target)
+
+Input file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map
+Output file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna.bsp
+
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/game'
+using basedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+WARNING: Couldn't locate texture for skip
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28461]: repairing invalid texture projection ("common/caulk" near -1472 -1888 -384)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28462]: repairing invalid texture projection ("common/caulk" near -1472 -1888 -384)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28465]: repairing invalid texture projection ("common/caulk" near 1280 1568 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28466]: repairing invalid texture projection ("common/caulk" near 1280 1568 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28469]: repairing invalid texture projection ("common/caulk" near -1472 -1888 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28470]: repairing invalid texture projection ("common/caulk" near -1472 -1888 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28473]: repairing invalid texture projection ("common/caulk" near 1280 1568 1056)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28474]: repairing invalid texture projection ("common/caulk" near 1280 1568 1056)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28477]: repairing invalid texture projection ("common/caulk" near -1472 -1888 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28478]: repairing invalid texture projection ("common/caulk" near -1472 -1888 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28481]: repairing invalid texture projection ("common/caulk" near -1440 1568 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28482]: repairing invalid texture projection ("common/caulk" near -1440 1568 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28485]: repairing invalid texture projection ("common/caulk" near 1248 -1888 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28486]: repairing invalid texture projection ("common/caulk" near 1248 -1888 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28489]: repairing invalid texture projection ("common/caulk" near 1280 1568 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28490]: repairing invalid texture projection ("common/caulk" near 1280 1568 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28493]: repairing invalid texture projection ("common/caulk" near -1440 -1888 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28494]: repairing invalid texture projection ("common/caulk" near -1440 -1888 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28497]: repairing invalid texture projection ("common/caulk" near 1248 -1856 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28498]: repairing invalid texture projection ("common/caulk" near 1248 -1856 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28501]: repairing invalid texture projection ("common/caulk" near -1440 1536 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28502]: repairing invalid texture projection ("common/caulk" near -1440 1536 -352)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28505]: repairing invalid texture projection ("common/caulk" near 1248 1568 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28506]: repairing invalid texture projection ("common/caulk" near 1248 1568 1024)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 886]: brush has multiple face contents (SOLID vs WINDOW | TRANSLUCENT | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 894]: brush has multiple face contents (SOLID vs WINDOW | TRANSLUCENT | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 34273]: brush has multiple face contents (SOLID vs WINDOW | TRANSLUCENT | DETAIL), the former will be used.
+      352 entities
+       45 unique textures
+    1,425 texinfos
+    8,350 unique planes
+
+INFO: world extents calculated to 3800 units
+WARNING: Entity at /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna_q2.map[line 28561] has multiple origin brushes
+     3,602 brushes
+         1 utility brushes removed
+        10 brushes offset by origins
+    23,101 sides
+     5,554 side bevels
+
+Processing map...
+        8 LAVA | TRANSLUCENT | DETAIL brushes
+        2 WINDOW | TRANSLUCENT | DETAIL brushes
+      130 PLAYERCLIP | MONSTERCLIP | DETAIL brushes
+    3,424 SOLID brushes
+    3,564 brushes total
+    22,848 visible sides
+INFO: calculating BSP for 3564 brushes with 22848 sides
+chopped 3564 brushes into 3552
+     12 brushes swallowed
+    195 brushes created from the chompening
+     3,552 brushes
+    10,484 visible faces
+    12,288 non-visible faces
+    30,121 nodes
+    12,005 non-visible nodes
+    29,469 expensive split nodes
+       652 mid-split nodes
+    30,122 leaves
+       204 LAVA | TRANSLUCENT | DETAIL leafs
+         7 WINDOW | TRANSLUCENT | DETAIL leafs
+        66 SOLID | WINDOW leafs
+     2,118 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+     2,394 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+    14,982 SOLID leafs
+       545 SOLID | LAVA leafs
+     9,806 EMPTY leafs
+    30,122 leafs total
+    45 max tree height
+    19 avg tree height
+    94 tiny portals
+    126,921 tree portals
+    1,554 outside leaves
+    0 detail filled leafs
+     3,552 brushes
+     9,023 visible faces
+    13,749 non-visible faces
+    25,093 nodes
+    11,862 non-visible nodes
+    25,093 expensive split nodes
+    25,094 leaves
+       181 LAVA | TRANSLUCENT | DETAIL leafs
+         4 WINDOW | TRANSLUCENT | DETAIL leafs
+        58 SOLID | WINDOW leafs
+     1,853 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+     1,972 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+    12,875 SOLID leafs
+       599 SOLID | LAVA leafs
+     7,552 EMPTY leafs
+    25,094 leafs total
+    41 max tree height
+    19 avg tree height
+    102 tiny portals
+    109,190 tree portals
+    1,137 outside leaves
+    0 detail filled leafs
+    4 areas
+    1 area portals
+    102 tiny portals
+    109,190 tree portals
+WARNING: 1,375 sides not found (use -verbose to display)
+    79,142 sides visible
+    32,773 makefaces
+    11,777 merged
+     4,462 subdivided
+    8,827 nodes pruned
+    50 tiny portals
+     8,572 player-occupiable leaves
+     7,446 clusters of leaves
+    23,896 vis portals
+        59 SOLID | LAVA | PLAYERCLIP | MONSTERCLIP leafs
+       168 LAVA | TRANSLUCENT | DETAIL leafs
+         4 WINDOW | TRANSLUCENT | DETAIL leafs
+        34 SOLID | WINDOW leafs
+       982 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+       201 SOLID | LAVA leafs
+     6,457 EMPTY leafs
+     1,943 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+     6,419 SOLID leafs
+    16,267 leafs total
+    40 max tree height
+    18 avg tree height
+         2 edges degenerated
+    16,022 edges added by tjunctions
+    18,425 faces optimized through MWT
+    53,066 triangles computed from MWT
+     4,302 faces created via optimization of MWT triangles
+    56,892 edges
+    24,864 faces
+     3,552 total brushes
+    28,289 total brush sides
+    16,082 total leaf brushes
+     1,707 optimized brush side texinfos
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna.bsp as Quake II BSP IBSP:38
+Wrote /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/gehenna/gehenna.bsp
+
+count   lump name    byte size 
+     13 models              624
+   8524 planes           170480
+  28370 vertexes         340440
+  16604 nodes            464912
+   1411 texinfos         107236
+  25072 faces            501440
+  16618 leafs            465304
+  32603 leaffaces         65206
+  16234 leafbrushes       32468
+  57401 edges            229604
+ 105808 surfedges        423232
+   3590 brushes           43080
+  28567 brushsides       114268
+      5 areas                40
+      1 areaportals           8
+        lightdata             0
+        visdata               0
+        entdata           24668
+
+3.306s seconds elapsed
+
+

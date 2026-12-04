@@ -1,0 +1,27 @@
+---- vis / ericw-tools 2.0.0-alpha11 ----
+
+--- Options Summary ---
+    "fast" was set to "1" (from command line)
+
+LoadBSPFile: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.bsp'
+BSP is version Quake II BSP IBSP:38
+WARNING: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.bsp' is not a child of 'maps'; gamedir can't be automatically determined.
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas'
+WARNING: failed to find basedir '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/baseq2'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+Loading extended texinfo flags from /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.texinfo.json...
+  7654 clusters
+ 29381 portals
+Calculating Base Vis:
+Calculating Full Vis:
+Expanding clusters...
+WARNING: Leaf portals saw into cluster (1881)
+average clusters visible: 6013
+c_noclip: 0
+c_chains: 0
+visdatasize:6764349  compressed from 7324878
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.bsp as Quake II BSP IBSP:38
+67.56s elapsed
+
+

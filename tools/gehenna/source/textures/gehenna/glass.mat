@@ -1,0 +1,20 @@
+{
+	diffusemap gehenna/glass
+	hardness 6.27
+	parallax 0.00
+	contents "detail"
+	surface "blend_66 reflect"
+	{
+		reflect
+		color 1.02 1.01 1.01 0.24
+		lighting 1.33 flat
+	}
+	{
+		texture gehenna/glass
+		blend src_alpha one
+		color 1.00 1.00 1.00 1.00
+		scale.s 6.000
+		scale.t 6.000
+		envmap
+	}
+}

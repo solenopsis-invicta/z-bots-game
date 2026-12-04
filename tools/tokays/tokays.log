@@ -1,0 +1,170 @@
+---- qbsp / ericw-tools 2.0.0-alpha11 ----
+
+--- Options Summary ---
+    "gamedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/game" (from command line)
+    "basedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays" (from command line)
+    "q2bsp" was set to "1" (from command line)
+    "chop" was set to "1" (from game target)
+    "maxedges" was set to "0" (from game target)
+
+Input file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map
+Output file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.bsp
+
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/game'
+using basedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+WARNING: Couldn't locate texture for skip
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10916]: repairing invalid texture projection ("common/caulk" near -160 -1888 -1120)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10917]: repairing invalid texture projection ("common/caulk" near -160 -1888 -1120)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10920]: repairing invalid texture projection ("common/caulk" near 1936 880 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10921]: repairing invalid texture projection ("common/caulk" near 1936 880 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10924]: repairing invalid texture projection ("common/caulk" near -160 -1888 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10925]: repairing invalid texture projection ("common/caulk" near -160 -1888 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10928]: repairing invalid texture projection ("common/caulk" near 1936 880 2192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10929]: repairing invalid texture projection ("common/caulk" near 1936 880 2192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10932]: repairing invalid texture projection ("common/caulk" near -160 -1888 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10933]: repairing invalid texture projection ("common/caulk" near -160 -1888 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10936]: repairing invalid texture projection ("common/caulk" near -128 880 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10937]: repairing invalid texture projection ("common/caulk" near -128 880 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10940]: repairing invalid texture projection ("common/caulk" near 1904 -1888 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10941]: repairing invalid texture projection ("common/caulk" near 1904 -1888 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10944]: repairing invalid texture projection ("common/caulk" near 1936 880 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10945]: repairing invalid texture projection ("common/caulk" near 1936 880 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10948]: repairing invalid texture projection ("common/caulk" near -128 -1888 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10949]: repairing invalid texture projection ("common/caulk" near -128 -1888 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10952]: repairing invalid texture projection ("common/caulk" near 1904 -1856 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10953]: repairing invalid texture projection ("common/caulk" near 1904 -1856 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10956]: repairing invalid texture projection ("common/caulk" near -128 848 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10957]: repairing invalid texture projection ("common/caulk" near -128 848 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10960]: repairing invalid texture projection ("common/caulk" near 1904 880 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 10961]: repairing invalid texture projection ("common/caulk" near 1904 880 2160)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays_q2.map[line 13407]: brush has multiple face contents (PLAYERCLIP | DETAIL vs SOLID), the former will be used.
+      279 entities
+       46 unique textures
+    1,053 texinfos
+    2,202 unique planes
+
+INFO: world extents calculated to 4408 units
+    1,457 brushes
+    8,831 sides
+    1,553 side bevels
+
+Processing map...
+        7 SOLID | LADDER brushes
+       24 PLAYERCLIP | DETAIL brushes
+        1 MIST | TRANSLUCENT | DETAIL brushes
+      176 SOLID | DETAIL brushes
+    1,102 SOLID brushes
+    1,310 brushes total
+    7,949 visible sides
+INFO: calculating BSP for 1310 brushes with 7949 sides
+chopped 1310 brushes into 1197
+    113 brushes swallowed
+     74 brushes created from the chompening
+    1,197 brushes
+    3,096 visible faces
+    4,154 non-visible faces
+    13,206 nodes
+     5,525 non-visible nodes
+     9,426 expensive split nodes
+     3,780 mid-split nodes
+    13,207 leaves
+         1 SOLID | MIST leafs
+       215 SOLID | PLAYERCLIP leafs
+        63 SOLID | LADDER leafs
+       357 SOLID | DETAIL leafs
+     6,508 SOLID leafs
+         1 MIST | TRANSLUCENT | DETAIL leafs
+       151 PLAYERCLIP | DETAIL leafs
+     5,911 EMPTY leafs
+    13,207 leafs total
+    25 max tree height
+    17 avg tree height
+    4 tiny portals
+    50,849 tree portals
+    4,229 outside leaves
+    0 detail filled leafs
+    1,197 brushes
+    2,071 visible faces
+    5,179 non-visible faces
+    7,450 nodes
+    5,376 non-visible nodes
+    7,450 expensive split nodes
+    7,451 leaves
+       39 SOLID | LADDER leafs
+       97 SOLID | PLAYERCLIP leafs
+        1 SOLID | MIST leafs
+      245 SOLID | DETAIL leafs
+    3,719 SOLID leafs
+       87 PLAYERCLIP | DETAIL leafs
+        1 MIST | TRANSLUCENT | DETAIL leafs
+    3,262 EMPTY leafs
+    7,451 leafs total
+    33 max tree height
+    15 avg tree height
+    23 tiny portals
+    31,603 tree portals
+    2,576 outside leaves
+    0 detail filled leafs
+    1 areas
+    1 area portals
+    23 tiny portals
+    31,603 tree portals
+WARNING: 119 sides not found (use -verbose to display)
+    10,012 sides visible
+    4,756 makefaces
+    2,078 merged
+    3,284 subdivided
+    5,748 nodes pruned
+    1 tiny portals
+    781 player-occupiable leaves
+    301 clusters of leaves
+    690 vis portals
+       11 SOLID | LADDER leafs
+       53 SOLID | PLAYERCLIP leafs
+        1 SOLID | MIST leafs
+      164 SOLID | DETAIL leafs
+       62 PLAYERCLIP | DETAIL leafs
+        1 MIST | TRANSLUCENT | DETAIL leafs
+      718 EMPTY leafs
+      693 SOLID leafs
+    1,703 leafs total
+    33 max tree height
+    15 avg tree height
+     4,521 edges added by tjunctions
+     5,810 faces optimized through MWT
+    16,279 triangles computed from MWT
+     1,194 faces created via optimization of MWT triangles
+    15,686 edges
+     7,114 faces
+    1,197 total brushes
+    8,688 total brush sides
+    3,010 total leaf brushes
+      413 optimized brush side texinfos
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.bsp as Quake II BSP IBSP:38
+Wrote /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/tokays/tokays.bsp
+
+count   lump name    byte size 
+     85 models             4080
+   1874 planes            37480
+   9110 vertexes         109320
+   2355 nodes             65940
+    903 texinfos          68628
+   7971 faces            159420
+   2441 leafs             68348
+   9806 leaffaces         19612
+   3184 leafbrushes        6368
+  17466 edges             69864
+  34167 surfedges        136668
+   1344 brushes           16128
+   9590 brushsides        38360
+      2 areas                16
+      1 areaportals           8
+        lightdata             0
+        visdata               0
+        entdata           18939
+
+1.654s seconds elapsed
+
+

@@ -1,0 +1,227 @@
+{
+ "dims": {
+  "common/caulk": [
+   64,
+   64
+  ],
+  "common/clip": [
+   64,
+   64
+  ],
+  "common/dust": [
+   64,
+   64
+  ],
+  "common/origin": [
+   64,
+   64
+  ],
+  "common/sky": [
+   64,
+   64
+  ],
+  "common/trigger": [
+   64,
+   64
+  ],
+  "evil/ex_cretebase_01_d": [
+   512,
+   512
+  ],
+  "evil/ex_cretebase_03_dark_d": [
+   512,
+   512
+  ],
+  "evil/ex_cretefloor_01_d": [
+   512,
+   512
+  ],
+  "evil/ex_cretefloor_01b_d": [
+   512,
+   512
+  ],
+  "evil/ex_cretewall_01_d": [
+   512,
+   512
+  ],
+  "evil/ex_cretewall_02_d": [
+   512,
+   512
+  ],
+  "evil/ex_cretewall_03_d": [
+   512,
+   512
+  ],
+  "evil/exmetalbase03_d": [
+   512,
+   512
+  ],
+  "gehenna/clangfloor_01b_d": [
+   256,
+   256
+  ],
+  "gehenna/glass": [
+   256,
+   256
+  ],
+  "gehenna/glass2": [
+   256,
+   256
+  ],
+  "gehenna/light4": [
+   256,
+   128
+  ],
+  "gehenna/mtl_wrn_01_d": [
+   512,
+   512
+  ],
+  "gehenna/pipefix": [
+   128,
+   128
+  ],
+  "gehenna/pipefixside": [
+   128,
+   128
+  ],
+  "gehenna/wbasic1_7": [
+   256,
+   256
+  ],
+  "gehenna_x/lava": [
+   128,
+   128
+  ],
+  "padbase/padfx-yellow": [
+   256,
+   256
+  ],
+  "prototype/grid": [
+   128,
+   128
+  ],
+  "q4power/bigmet2": [
+   128,
+   256
+  ],
+  "q4power/glue1": [
+   128,
+   128
+  ],
+  "q4power/glue2": [
+   128,
+   128
+  ],
+  "q4power/mech1": [
+   256,
+   256
+  ],
+  "q4power/panel128_1": [
+   256,
+   256
+  ],
+  "q4power/panel64_1": [
+   128,
+   256
+  ],
+  "q4power/panel64_2a": [
+   128,
+   256
+  ],
+  "q4power/panel64_2b": [
+   128,
+   256
+  ],
+  "q4power/panel64_3b": [
+   128,
+   256
+  ],
+  "q4power/panel64_4": [
+   128,
+   256
+  ],
+  "q4power/panel64_5": [
+   128,
+   256
+  ],
+  "q4power/panel64_5a": [
+   128,
+   256
+  ],
+  "q4power/panel64_6": [
+   128,
+   256
+  ],
+  "q4power/panel64_7b": [
+   128,
+   256
+  ],
+  "q4power/panel64_7c": [
+   128,
+   256
+  ],
+  "q4power/panel64_7d": [
+   128,
+   256
+  ],
+  "q4power/rock1": [
+   1024,
+   512
+  ],
+  "trak5/light2": [
+   128,
+   128
+  ],
+  "trak5/pipe1a": [
+   256,
+   256
+  ]
+ },
+ "ext": {
+  "common/caulk": ".jpg",
+  "common/clip": ".png",
+  "common/dust": ".jpg",
+  "common/origin": ".jpg",
+  "common/sky": ".jpg",
+  "common/trigger": ".jpg",
+  "evil/ex_cretebase_01_d": ".jpg",
+  "evil/ex_cretebase_03_dark_d": ".jpg",
+  "evil/ex_cretefloor_01_d": ".jpg",
+  "evil/ex_cretefloor_01b_d": ".jpg",
+  "evil/ex_cretewall_01_d": ".jpg",
+  "evil/ex_cretewall_02_d": ".jpg",
+  "evil/ex_cretewall_03_d": ".jpg",
+  "evil/exmetalbase03_d": ".jpg",
+  "gehenna/clangfloor_01b_d": ".jpg",
+  "gehenna/glass": ".png",
+  "gehenna/glass2": ".png",
+  "gehenna/light4": ".jpg",
+  "gehenna/mtl_wrn_01_d": ".jpg",
+  "gehenna/pipefix": ".jpg",
+  "gehenna/pipefixside": ".jpg",
+  "gehenna/wbasic1_7": ".jpg",
+  "gehenna_x/lava": ".png",
+  "padbase/padfx-yellow": ".jpg",
+  "prototype/grid": ".png",
+  "q4power/bigmet2": ".jpg",
+  "q4power/glue1": ".jpg",
+  "q4power/glue2": ".jpg",
+  "q4power/mech1": ".jpg",
+  "q4power/panel128_1": ".jpg",
+  "q4power/panel64_1": ".jpg",
+  "q4power/panel64_2a": ".jpg",
+  "q4power/panel64_2b": ".jpg",
+  "q4power/panel64_3b": ".jpg",
+  "q4power/panel64_4": ".jpg",
+  "q4power/panel64_5": ".jpg",
+  "q4power/panel64_5a": ".jpg",
+  "q4power/panel64_6": ".jpg",
+  "q4power/panel64_7b": ".jpg",
+  "q4power/panel64_7c": ".jpg",
+  "q4power/panel64_7d": ".jpg",
+  "q4power/rock1": ".jpg",
+  "trak5/light2": ".jpg",
+  "trak5/pipe1a": ".jpg"
+ },
+ "glow": {}
+}

@@ -1,0 +1,18 @@
+{
+	diffusemap trak5/light2
+	roughness 0.66
+	hardness 1.74
+	specularity 1.68
+	parallax 2.99
+	{
+		texture trak5/light2_fx
+		blend src_alpha one
+	}
+	{
+		texture trak5/light2_blend
+		blend src_alpha one
+	}
+	{
+		flare flare_1
+	}
+}

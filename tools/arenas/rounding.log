@@ -1,0 +1,155 @@
+---- qbsp / ericw-tools 2.0.0-alpha11 ----
+
+--- Options Summary ---
+    "gamedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/game" (from command line)
+    "basedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas" (from command line)
+    "q2bsp" was set to "1" (from command line)
+    "chop" was set to "1" (from game target)
+    "maxedges" was set to "0" (from game target)
+
+Input file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map
+Output file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.bsp
+
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/game'
+using basedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+WARNING: Couldn't locate texture for skip
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6352]: repairing invalid texture projection ("common/caulk" near -2496 -2032 -224)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6353]: repairing invalid texture projection ("common/caulk" near -2496 -2032 -224)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6356]: repairing invalid texture projection ("common/caulk" near 2496 2032 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6357]: repairing invalid texture projection ("common/caulk" near 2496 2032 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6360]: repairing invalid texture projection ("common/caulk" near -2496 -2032 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6361]: repairing invalid texture projection ("common/caulk" near -2496 -2032 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6364]: repairing invalid texture projection ("common/caulk" near 2496 2032 1329)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6365]: repairing invalid texture projection ("common/caulk" near 2496 2032 1329)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6368]: repairing invalid texture projection ("common/caulk" near -2496 -2032 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6369]: repairing invalid texture projection ("common/caulk" near -2496 -2032 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6372]: repairing invalid texture projection ("common/caulk" near -2464 2032 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6373]: repairing invalid texture projection ("common/caulk" near -2464 2032 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6376]: repairing invalid texture projection ("common/caulk" near 2464 -2032 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6377]: repairing invalid texture projection ("common/caulk" near 2464 -2032 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6380]: repairing invalid texture projection ("common/caulk" near 2496 2032 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6381]: repairing invalid texture projection ("common/caulk" near 2496 2032 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6384]: repairing invalid texture projection ("common/caulk" near -2464 -2032 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6385]: repairing invalid texture projection ("common/caulk" near -2464 -2032 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6388]: repairing invalid texture projection ("common/caulk" near 2464 -2000 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6389]: repairing invalid texture projection ("common/caulk" near 2464 -2000 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6392]: repairing invalid texture projection ("common/caulk" near -2464 2000 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6393]: repairing invalid texture projection ("common/caulk" near -2464 2000 -192)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6396]: repairing invalid texture projection ("common/caulk" near 2464 2032 1297)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding_q2.map[line 6397]: repairing invalid texture projection ("common/caulk" near 2464 2032 1297)
+      189 entities
+       24 unique textures
+      448 texinfos
+    7,702 unique planes
+
+INFO: world extents calculated to 5016 units
+     1,468 brushes
+    11,445 sides
+     5,682 side bevels
+
+Processing map...
+       52 PLAYERCLIP | MONSTERCLIP | DETAIL brushes
+    1,396 SOLID brushes
+    1,448 brushes total
+    11,261 visible sides
+INFO: calculating BSP for 1448 brushes with 11261 sides
+chopped 1448 brushes into 1439
+     9 brushes swallowed
+    98 brushes created from the chompening
+    1,439 brushes
+    8,983 visible faces
+    2,223 non-visible faces
+    43,377 nodes
+     9,148 non-visible nodes
+    37,376 expensive split nodes
+     6,001 mid-split nodes
+    43,378 leaves
+       416 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+       500 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+    21,470 SOLID leafs
+    20,992 EMPTY leafs
+    43,378 leafs total
+    44 max tree height
+    20 avg tree height
+    1,226 tiny portals
+    170,114 tree portals
+    6,914 outside leaves
+    0 detail filled leafs
+    1,439 brushes
+    7,246 visible faces
+    3,960 non-visible faces
+    18,660 nodes
+     3,836 non-visible nodes
+    18,660 expensive split nodes
+    18,661 leaves
+       204 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+       274 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+     9,456 SOLID leafs
+     8,727 EMPTY leafs
+    18,661 leafs total
+    64 max tree height
+    27 avg tree height
+    1,274 tiny portals
+    88,467 tree portals
+    1,053 outside leaves
+    0 detail filled leafs
+    6 areas
+    1 area portals
+    1,274 tiny portals
+    88,467 tree portals
+WARNING: 358 sides not found (use -verbose to display)
+    47,404 sides visible
+    22,843 makefaces
+     7,145 merged
+    10,868 subdivided
+    5,794 nodes pruned
+    1,071 tiny portals
+     7,948 player-occupiable leaves
+     7,654 clusters of leaves
+    29,381 vis portals
+       148 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+     7,674 EMPTY leafs
+       274 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+     4,771 SOLID leafs
+    12,867 leafs total
+    62 max tree height
+    27 avg tree height
+        13 edges degenerated
+    23,730 edges added by tjunctions
+    23,776 faces optimized through MWT
+    70,909 triangles computed from MWT
+     5,979 faces created via optimization of MWT triangles
+    71,433 edges
+    32,389 faces
+     1,439 total brushes
+    16,840 total brush sides
+     7,816 total leaf brushes
+       101 optimized brush side texinfos
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.bsp as Quake II BSP IBSP:38
+Wrote /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.bsp
+
+count   lump name    byte size 
+     13 models              624
+   7757 planes           155140
+  36868 vertexes         442416
+  13030 nodes            364840
+    432 texinfos          32832
+  32741 faces            654820
+  13044 leafs            365232
+  39157 leaffaces         78314
+   7883 leafbrushes       15766
+  72204 edges            288816
+ 139869 surfedges        559476
+   1459 brushes           17508
+  17072 brushsides        68288
+      7 areas                56
+      1 areaportals           8
+        lightdata             0
+        visdata               0
+        entdata            9671
+
+3.552s seconds elapsed
+
+

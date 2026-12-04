@@ -1,0 +1,23 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({ args: ['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] });
+const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+const errors = [];
+page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
+page.on('pageerror', e => errors.push('EXC ' + e.message));
+await page.goto('http://127.0.0.1:8099/', { waitUntil: 'networkidle' });
+try { await page.waitForFunction('window.__READY === true || window.__ERROR', { timeout: 60000 }); } catch { console.log('READY timeout'); }
+console.log('ready:', await page.evaluate('window.__READY'), 'err:', await page.evaluate('window.__ERROR || null'));
+await page.waitForTimeout(2500);
+console.log('loader present:', await page.evaluate('!!document.getElementById("loader")'));
+await page.screenshot({ path: 'shots/live-idle.png' });
+await page.keyboard.down('w');
+await page.waitForTimeout(1500);
+await page.keyboard.up('w');
+await page.waitForTimeout(400);
+await page.screenshot({ path: 'shots/live-walk.png' });
+await page.keyboard.press('2');
+await page.waitForTimeout(1600);
+await page.screenshot({ path: 'shots/live-scan.png' });
+console.log('state:', await page.evaluate(() => window.__APP.robot.state), 'pos:', await page.evaluate(() => window.__APP.robot.pos.toArray().map(n=>+n.toFixed(2))));
+console.log('errors:', errors.slice(0, 8));
+await browser.close();

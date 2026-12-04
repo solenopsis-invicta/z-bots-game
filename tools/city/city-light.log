@@ -1,0 +1,100 @@
+---- light / ericw-tools 2.0.0-alpha11 ----
+LoadBSPFile: 'city.bsp'
+BSP is version Quake BSP2 bsp2
+INFO: using built-in palette.
+ConvertTextures: WARNING: invalid size data for 
+Loading extended texinfo flags from city.texinfo.json...
+Loading extended content flags from city.content.json...
+105 entities read, 48 are lights.
+.lit colored light output requested on command line.
+
+--- Options Summary ---
+    "light" was set to "6.000000" (from map)
+    "minlight_color" was set to "120 140 170" (from map)
+    "dirt" was set to "1" (from map)
+    "dirtdepth" was set to "160.000000" (from map)
+    "dirtscale" was set to "1.400000" (from map)
+    "minlight_dirt" was set to "1" (from command line)
+    "bounce" was set to "1" (from command line)
+    "bouncescale" was set to "1.100000" (from map)
+    "sunlight" was set to "260.000000" (from map)
+    "sunlight_color" was set to "255 222 180" (from map)
+    "sunlight2" was set to "150.000000" (from map)
+    "sunlight2_color" was set to "150 178 225" (from map)
+    "sunlight_dirt" was set to "1.000000" (from command line)
+    "sunlight2_dirt" was set to "1.000000" (from command line)
+    "sunlight_mangle" was set to "-0.48642042 -0.69468033 -0.52991927" (from map)
+    "extra" was set to "4" (from command line)
+
+DecompressAllVis: invalid visofs for leaf 0
+Embree_TraceInit: Embree version: 4.4.0
+Embree_TraceInit: 
+	142 sky faces
+	11417 solid faces
+	0 filtered faces
+	0 shadow-casting skip faces
+SetupLights: 48 initial lights
+SetupLights: 48 after surface lights
+SetupLights: 48 after jittering
+WARNING: couldn't nudge light out of solid at -2900 352 172
+WARNING: couldn't nudge light out of solid at -2480 352 172
+WARNING: couldn't nudge light out of solid at -2060 352 172
+WARNING: couldn't nudge light out of solid at -1640 352 172
+WARNING: couldn't nudge light out of solid at -1220 352 172
+WARNING: couldn't nudge light out of solid at -800 352 172
+WARNING: couldn't nudge light out of solid at -416 400 172
+WARNING: couldn't nudge light out of solid at -416 820 172
+WARNING: couldn't nudge light out of solid at -416 1240 172
+WARNING: couldn't nudge light out of solid at -416 1660 172
+WARNING: couldn't nudge light out of solid at -416 2080 172
+WARNING: couldn't nudge light out of solid at -416 2500 172
+WARNING: couldn't nudge light out of solid at 500 352 172
+WARNING: couldn't nudge light out of solid at 500 -352 172
+WARNING: couldn't nudge light out of solid at 416 500 172
+WARNING: couldn't nudge light out of solid at 416 -500 172
+WARNING: couldn't nudge light out of solid at -500 -352 172
+WARNING: couldn't nudge light out of solid at -416 -500 172
+WARNING: couldn't nudge light out of solid at 920 352 172
+WARNING: couldn't nudge light out of solid at 920 -352 172
+WARNING: couldn't nudge light out of solid at 416 920 172
+WARNING: couldn't nudge light out of solid at 416 -920 172
+WARNING: couldn't nudge light out of solid at -920 -352 172
+WARNING: couldn't nudge light out of solid at -416 -920 172
+WARNING: couldn't nudge light out of solid at 1340 352 172
+WARNING: couldn't nudge light out of solid at 1340 -352 172
+WARNING: couldn't nudge light out of solid at 416 1340 172
+WARNING: couldn't nudge light out of solid at 416 -1340 172
+WARNING: couldn't nudge light out of solid at -1340 -352 172
+WARNING: couldn't nudge light out of solid at -416 -1340 172
+WARNING: couldn't nudge light out of solid at 1760 352 172
+WARNING: couldn't nudge light out of solid at 1760 -352 172
+WARNING: couldn't nudge light out of solid at 416 1760 172
+WARNING: couldn't nudge light out of solid at 416 -1760 172
+WARNING: couldn't nudge light out of solid at -1760 -352 172
+WARNING: couldn't nudge light out of solid at -416 -1760 172
+WARNING: couldn't nudge light out of solid at 2180 352 172
+WARNING: couldn't nudge light out of solid at 2180 -352 172
+WARNING: couldn't nudge light out of solid at 416 2180 172
+WARNING: couldn't nudge light out of solid at 416 -2180 172
+WARNING: couldn't nudge light out of solid at -2180 -352 172
+WARNING: couldn't nudge light out of solid at -416 -2180 172
+WARNING: couldn't nudge light out of solid at 2600 352 172
+WARNING: couldn't nudge light out of solid at 2600 -352 172
+WARNING: couldn't nudge light out of solid at 416 2600 172
+WARNING: couldn't nudge light out of solid at 416 -2600 172
+WARNING: couldn't nudge light out of solid at -2600 -352 172
+WARNING: couldn't nudge light out of solid at -416 -2600 172
+Final count: 48 lights, 66 suns in use.
+       48 dirtmap vectors
+0 surface light points in use.
+map uses color: true
+lightmap size (total): 4155568
+Lighting Completed.
+
+Writing city.lit
+0 switchable light styles (32 max)
+Writing city.bsp as Quake BSP2 bsp2
+343.275s seconds elapsed
+0 empty lightmaps
+
+

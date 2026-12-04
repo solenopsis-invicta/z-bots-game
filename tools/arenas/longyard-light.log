@@ -1,0 +1,1731 @@
+---- light / ericw-tools 2.0.0-alpha11 ----
+LoadBSPFile: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard.bsp'
+BSP is version Quake II BSP IBSP:38
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/game'
+using basedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+Loading extended texinfo flags from /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard.texinfo.json...
+Loading extended content flags from /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard.content.json...
+214 entities read, 52 are lights.
+
+--- Options Summary ---
+    "gamedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/game" (from command line)
+    "basedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas" (from command line)
+    "range" was set to "1.000000" (from game target)
+    "light" was set to "22.000000" (from map)
+    "minlight_color" was set to "170 150 130" (from map)
+    "dirt" was set to "1" (from map)
+    "dirtdepth" was set to "96.000000" (from map)
+    "dirtscale" was set to "1.500000" (from map)
+    "minlight_dirt" was set to "1" (from command line)
+    "bounce" was set to "1" (from game target)
+    "bouncestyled" was set to "1" (from game target)
+    "bouncescale" was set to "0.850000" (from game target)
+    "bouncecolorscale" was set to "0.500000" (from game target)
+    "surflightscale" was set to "0.650000" (from game target)
+    "surflightskyscale" was set to "0.650000" (from game target)
+    "sunlight" was set to "190.000000" (from map)
+    "sunlight_color" was set to "255 196 150" (from map)
+    "sunlight2" was set to "70.000000" (from map)
+    "sunlight2_color" was set to "150 140 135" (from map)
+    "sunlight_dirt" was set to "1.000000" (from command line)
+    "sunlight2_dirt" was set to "1.000000" (from command line)
+    "sunlight_mangle" was set to "0.52654076 0.3686878 -0.76604444" (from map)
+    "surflight_radiosity" was set to "1" (from game target)
+
+Embree_TraceInit: Embree version: 4.4.0
+Embree_TraceInit: 
+	318 sky faces
+	30743 solid faces
+	0 filtered faces
+	0 shadow-casting skip faces
+SetupLights: 52 initial lights
+SetupLights: 52 after surface lights
+SetupLights: 52 after jittering
+Final count: 52 lights, 66 suns in use.
+       48 dirtmap vectors
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16124, s extents = 334, shift = 16
+   texture common/sky at (1000 -328 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16124, s extents = 334, shift = 16
+   texture common/sky at (1000 -328 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16127, t extents = 258, shift = 16
+   texture common/sky at (-1760 -336 224)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16127, t extents = 258, shift = 16
+   texture common/sky at (-1760 -336 224)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16138, s extents = 358, shift = 16
+   texture common/sky at (-1760 -336 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16138, s extents = 358, shift = 16
+   texture common/sky at (-1760 -336 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 4303, s extents = 320, shift = 16
+   texture common/sky at (-1728 2400 1248)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 4303, s extents = 320, shift = 16
+   texture common/sky at (-1728 2400 1248)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16447, s extents = 676, shift = 16
+   texture common/sky at (-1760 -3040 1248)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16447, t extents = 256, shift = 16
+   texture common/sky at (-1760 -3040 1248)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16447, s extents = 676, shift = 16
+   texture common/sky at (-1760 -3040 1248)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16447, t extents = 256, shift = 16
+   texture common/sky at (-1760 -3040 1248)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 1328, s extents = 296, shift = 16
+   texture common/sky at (576 2400 1248)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 1328, s extents = 296, shift = 16
+   texture common/sky at (576 2400 1248)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 4306, s extents = 320, shift = 16
+   texture common/sky at (-928 1600 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 4306, s extents = 320, shift = 16
+   texture common/sky at (-928 1600 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 1329, s extents = 296, shift = 16
+   texture common/sky at (1152 1600 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 1329, s extents = 296, shift = 16
+   texture common/sky at (1152 1600 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 8814, s extents = 342, shift = 16
+   texture common/sky at (1760 1088 192)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 8814, s extents = 342, shift = 16
+   texture common/sky at (1760 1088 192)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 1367, s extents = 296, shift = 16
+   texture common/sky at (576 2400 304)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 1367, s extents = 296, shift = 16
+   texture common/sky at (576 2400 304)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 8816, s extents = 304, shift = 16
+   texture common/sky at (1760 -792 160)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 8816, s extents = 304, shift = 16
+   texture common/sky at (1760 -792 160)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 4443, s extents = 284, shift = 16
+   texture common/sky at (-1316 2400 304)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 4443, s extents = 284, shift = 16
+   texture common/sky at (-1316 2400 304)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16448, s extents = 524, shift = 16
+   texture common/sky at (-1760 -336 1248)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16448, t extents = 256, shift = 16
+   texture common/sky at (-1760 -336 1248)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16448, s extents = 524, shift = 16
+   texture common/sky at (-1760 -336 1248)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16448, t extents = 256, shift = 16
+   texture common/sky at (-1760 -336 1248)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10041, s extents = 270, shift = 16
+   texture common/sky at (-448 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10041, s extents = 270, shift = 16
+   texture common/sky at (-448 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10841, s extents = 552, shift = 16
+   texture common/sky at (-1760 1088 416)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10841, s extents = 552, shift = 16
+   texture common/sky at (-1760 1088 416)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16449, s extents = 488, shift = 16
+   texture common/sky at (1760 -2432 224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16449, t extents = 256, shift = 16
+   texture common/sky at (1760 -2432 224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16449, s extents = 488, shift = 16
+   texture common/sky at (1760 -2432 224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16449, t extents = 256, shift = 16
+   texture common/sky at (1760 -2432 224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 12787, s extents = 372, shift = 16
+   texture common/sky at (-1760 1088 352)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 12787, s extents = 372, shift = 16
+   texture common/sky at (-1760 1088 352)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10042, t extents = 270, shift = 16
+   texture common/sky at (-768 1440 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10042, t extents = 270, shift = 16
+   texture common/sky at (-768 1440 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16450, s extents = 880, shift = 16
+   texture common/sky at (32 -3040 224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16450, t extents = 256, shift = 16
+   texture common/sky at (32 -3040 224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16450, s extents = 880, shift = 16
+   texture common/sky at (32 -3040 224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16450, t extents = 256, shift = 16
+   texture common/sky at (32 -3040 224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10843, t extents = 552, shift = 16
+   texture common/sky at (-1760 192 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10843, t extents = 552, shift = 16
+   texture common/sky at (-1760 192 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5843, s extents = 268, shift = 16
+   texture common/sky at (-1728 2400 232)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5843, s extents = 268, shift = 16
+   texture common/sky at (-1728 2400 232)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5874, s extents = 268, shift = 16
+   texture common/sky at (-1728 2400 224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5874, s extents = 268, shift = 16
+   texture common/sky at (-1728 2400 224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5138, s extents = 288, shift = 16
+   texture common/sky at (-1316 2400 304)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5138, s extents = 288, shift = 16
+   texture common/sky at (-1316 2400 304)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5903, s extents = 872, shift = 16
+   texture common/sky at (-656 2400 224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5903, s extents = 872, shift = 16
+   texture common/sky at (-656 2400 224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 14327, t extents = 258, shift = 16
+   texture common/sky at (-1760 -328 216)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 14327, t extents = 258, shift = 16
+   texture common/sky at (-1760 -328 216)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10351, s extents = 312, shift = 16
+   texture common/sky at (480 192 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10351, s extents = 312, shift = 16
+   texture common/sky at (480 192 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5950, s extents = 570, shift = 16
+   texture common/sky at (-552 2400 160)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5950, s extents = 570, shift = 16
+   texture common/sky at (-552 2400 160)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5951, s extents = 872, shift = 16
+   texture common/sky at (552 2400 160)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5951, s extents = 872, shift = 16
+   texture common/sky at (552 2400 160)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 14329, s extents = 690, shift = 16
+   texture common/sky at (-328 -328 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 14329, s extents = 690, shift = 16
+   texture common/sky at (-328 -328 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10844, t extents = 310, shift = 16
+   texture common/sky at (-768 360 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 10844, t extents = 310, shift = 16
+   texture common/sky at (-768 360 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16451, s extents = 880, shift = 16
+   texture common/sky at (-328 -336 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16451, t extents = 676, shift = 16
+   texture common/sky at (-328 -336 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16451, s extents = 880, shift = 16
+   texture common/sky at (-328 -336 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16451, t extents = 676, shift = 16
+   texture common/sky at (-328 -336 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 13441, s extents = 328, shift = 16
+   texture common/sky at (-1760 1680 192)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 13441, s extents = 328, shift = 16
+   texture common/sky at (-1760 1680 192)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6280, s extents = 672, shift = 16
+   texture common/sky at (1760 1600 1248)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6280, s extents = 672, shift = 16
+   texture common/sky at (1760 1600 1248)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 11157, s extents = 328, shift = 16
+   texture common/sky at (-1760 1680 352)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 11157, s extents = 328, shift = 16
+   texture common/sky at (-1760 1680 352)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5452, s extents = 872, shift = 16
+   texture common/sky at (-656 2400 256)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5452, s extents = 872, shift = 16
+   texture common/sky at (-656 2400 256)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5453, s extents = 296, shift = 16
+   texture common/sky at (576 2400 288)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5453, s extents = 296, shift = 16
+   texture common/sky at (576 2400 288)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5732, s extents = 604, shift = 16
+   texture common/sky at (-656 2400 232)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 5732, s extents = 604, shift = 16
+   texture common/sky at (-656 2400 232)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6894, t extents = 400, shift = 16
+   texture common/sky at (1152 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6894, t extents = 400, shift = 16
+   texture common/sky at (1152 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6909, t extents = 320, shift = 16
+   texture common/sky at (768 -96 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6909, t extents = 320, shift = 16
+   texture common/sky at (768 -96 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 7224, s extents = 304, shift = 16
+   texture common/sky at (768 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 7224, t extents = 304, shift = 16
+   texture common/sky at (768 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 7224, s extents = 304, shift = 16
+   texture common/sky at (768 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 7224, t extents = 304, shift = 16
+   texture common/sky at (768 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6281, s extents = 584, shift = 16
+   texture common/sky at (1760 -1088 1248)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6281, s extents = 584, shift = 16
+   texture common/sky at (1760 -1088 1248)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 7479, s extents = 382, shift = 16
+   texture common/sky at (1760 1088 192)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 7479, s extents = 382, shift = 16
+   texture common/sky at (1760 1088 192)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6282, t extents = 672, shift = 16
+   texture common/sky at (1760 1600 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6282, t extents = 672, shift = 16
+   texture common/sky at (1760 1600 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 22941, s extents = 375, shift = 16
+   texture common/sky at (1760 -1088 160)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 22941, s extents = 375, shift = 16
+   texture common/sky at (1760 -1088 160)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6353, s extents = 584, shift = 16
+   texture common/sky at (1760 -276.68628 352)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6353, s extents = 584, shift = 16
+   texture common/sky at (1760 -276.68628 352)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 22954, s extents = 375, shift = 16
+   texture common/sky at (-1760 -792 160)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 22954, s extents = 375, shift = 16
+   texture common/sky at (-1760 -792 160)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23031, s extents = 880, shift = 16
+   texture common/sky at (32 -3040 160)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23031, s extents = 880, shift = 16
+   texture common/sky at (32 -3040 160)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23062, s extents = 434, shift = 16
+   texture common/sky at (1760 -2264 144)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23062, s extents = 434, shift = 16
+   texture common/sky at (1760 -2264 144)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23087, s extents = 434, shift = 16
+   texture common/sky at (-1760 -2264 144)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23087, s extents = 434, shift = 16
+   texture common/sky at (-1760 -2264 144)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16480, s extents = 336, shift = 16
+   texture common/sky at (1760 -2264 160)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16480, s extents = 336, shift = 16
+   texture common/sky at (1760 -2264 160)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23180, s extents = 880, shift = 16
+   texture common/sky at (1760 -3040 144)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23180, s extents = 880, shift = 16
+   texture common/sky at (1760 -3040 144)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23181, s extents = 430, shift = 16
+   texture common/sky at (-1760 -3040 144)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23181, s extents = 430, shift = 16
+   texture common/sky at (-1760 -3040 144)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23190, s extents = 626, shift = 16
+   texture common/sky at (1760 -2400 80)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23190, s extents = 626, shift = 16
+   texture common/sky at (1760 -2400 80)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23227, s extents = 430, shift = 16
+   texture common/sky at (1096 -3040 0)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23227, s extents = 430, shift = 16
+   texture common/sky at (1096 -3040 0)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23246, s extents = 626, shift = 16
+   texture common/sky at (-1760 -2400 80)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23246, s extents = 626, shift = 16
+   texture common/sky at (-1760 -2400 80)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6737, s extents = 434, shift = 16
+   texture common/sky at (1152 1256 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6737, s extents = 434, shift = 16
+   texture common/sky at (1152 1256 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16813, s extents = 524, shift = 16
+   texture common/sky at (-1760 -2432 224)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16813, s extents = 524, shift = 16
+   texture common/sky at (-1760 -2432 224)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23283, s extents = 430, shift = 16
+   texture common/sky at (-40 -3040 80)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 23283, s extents = 430, shift = 16
+   texture common/sky at (-40 -3040 80)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6748, s extents = 434, shift = 16
+   texture common/sky at (768 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 6748, s extents = 434, shift = 16
+   texture common/sky at (768 1120 1248)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16913, s extents = 432, shift = 16
+   texture common/sky at (1760 -3040 224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 16913, s extents = 432, shift = 16
+   texture common/sky at (1760 -3040 224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 17067, s extents = 448, shift = 16
+   texture common/sky at (32 -3040 224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 17067, s extents = 448, shift = 16
+   texture common/sky at (32 -3040 224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24089, s extents = 504, shift = 16
+   texture common/sky at (1760 512 -32)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24089, s extents = 504, shift = 16
+   texture common/sky at (1760 512 -32)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24090, s extents = 856, shift = 16
+   texture common/sky at (1760 384 -32)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24090, s extents = 856, shift = 16
+   texture common/sky at (1760 384 -32)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27792, s extents = 888, shift = 16
+   texture common/sky at (-1760 384 -32)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27792, s extents = 888, shift = 16
+   texture common/sky at (-1760 384 -32)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27793, s extents = 472, shift = 16
+   texture common/sky at (-1760 768 0)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27793, s extents = 472, shift = 16
+   texture common/sky at (-1760 768 0)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27795, s extents = 626, shift = 16
+   texture common/sky at (-1760 -536 0)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27795, s extents = 626, shift = 16
+   texture common/sky at (-1760 -536 0)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24091, s extents = 626, shift = 16
+   texture common/sky at (1760 -3040 -16)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24091, s extents = 626, shift = 16
+   texture common/sky at (1760 -3040 -16)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24092, s extents = 408, shift = 16
+   texture common/sky at (1760 768 0)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24092, s extents = 408, shift = 16
+   texture common/sky at (1760 768 0)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27839, s extents = 472, shift = 16
+   texture common/sky at (-1760 2400 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27839, s extents = 472, shift = 16
+   texture common/sky at (-1760 2400 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27852, s extents = 392, shift = 16
+   texture common/sky at (-1096 2400 -32)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27852, s extents = 392, shift = 16
+   texture common/sky at (-1096 2400 -32)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29583, s extents = 344, shift = 16
+   texture common/sky at (-544 -3040 -224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29583, s extents = 344, shift = 16
+   texture common/sky at (-544 -3040 -224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27928, s extents = 856, shift = 16
+   texture common/sky at (-1760 384 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27928, s extents = 856, shift = 16
+   texture common/sky at (-1760 384 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27964, s extents = 392, shift = 16
+   texture common/sky at (-384 -3040 -64)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 27964, s extents = 392, shift = 16
+   texture common/sky at (-384 -3040 -64)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29626, s extents = 286, shift = 16
+   texture common/sky at (1760 2400 -224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29626, s extents = 286, shift = 16
+   texture common/sky at (1760 2400 -224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29629, s extents = 466, shift = 16
+   texture common/sky at (544 2400 -224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29629, s extents = 466, shift = 16
+   texture common/sky at (544 2400 -224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28152, s extents = 504, shift = 16
+   texture common/sky at (1760 512 -64)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28152, s extents = 504, shift = 16
+   texture common/sky at (1760 512 -64)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28153, s extents = 1008, shift = 16
+   texture common/sky at (1760 384 -64)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28153, s extents = 1008, shift = 16
+   texture common/sky at (1760 384 -64)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28154, s extents = 286, shift = 16
+   texture common/sky at (1760 1256 -224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28154, s extents = 286, shift = 16
+   texture common/sky at (1760 1256 -224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28161, s extents = 344, shift = 16
+   texture common/sky at (544 2400 -224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28161, s extents = 344, shift = 16
+   texture common/sky at (544 2400 -224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29834, s extents = 336, shift = 16
+   texture common/sky at (-1760 2400 -288)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29834, s extents = 336, shift = 16
+   texture common/sky at (-1760 2400 -288)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29837, s extents = 414, shift = 16
+   texture common/sky at (-544 2400 -224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29837, s extents = 414, shift = 16
+   texture common/sky at (-544 2400 -224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18575, s extents = 276, shift = 16
+   texture common/sky at (-552 2400 160)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18575, s extents = 276, shift = 16
+   texture common/sky at (-552 2400 160)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28719, s extents = 344, shift = 16
+   texture common/sky at (1760 -3040 -64)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28719, s extents = 344, shift = 16
+   texture common/sky at (1760 -3040 -64)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18223, s extents = 408, shift = 16
+   texture common/sky at (1760 768 0)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18223, s extents = 408, shift = 16
+   texture common/sky at (1760 768 0)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30009, s extents = 1008, shift = 16
+   texture common/sky at (1760 992 -224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30009, s extents = 1008, shift = 16
+   texture common/sky at (1760 992 -224)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30525, s extents = 896, shift = 16
+   texture common/sky at (-1760 -3040 -224)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30525, s extents = 896, shift = 16
+   texture common/sky at (-1760 -3040 -224)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30541, s extents = 412, shift = 16
+   texture common/sky at (-544 -3040 -224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30541, s extents = 412, shift = 16
+   texture common/sky at (-544 -3040 -224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30010, s extents = 412, shift = 16
+   texture common/sky at (544 -3040 -224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30010, s extents = 412, shift = 16
+   texture common/sky at (544 -3040 -224)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18225, s extents = 302, shift = 16
+   texture common/sky at (1096 2400 0)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18225, s extents = 302, shift = 16
+   texture common/sky at (1096 2400 0)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24979, s extents = 472, shift = 16
+   texture common/sky at (1760 2400 -32)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24979, s extents = 472, shift = 16
+   texture common/sky at (1760 2400 -32)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24995, s extents = 392, shift = 16
+   texture common/sky at (384 2400 -64)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 24995, s extents = 392, shift = 16
+   texture common/sky at (384 2400 -64)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18953, s extents = 408, shift = 16
+   texture common/sky at (-1760 1088 160)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18953, s extents = 408, shift = 16
+   texture common/sky at (-1760 1088 160)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18954, s extents = 302, shift = 16
+   texture common/sky at (-1728 2400 160)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 18954, s extents = 302, shift = 16
+   texture common/sky at (-1728 2400 160)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28898, s extents = 256, shift = 16
+   texture common/sky at (-104 2400 -224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 28898, s extents = 256, shift = 16
+   texture common/sky at (-104 2400 -224)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30730, s extents = 880, shift = 16
+   texture common/sky at (-112 -3040 -288)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30730, s extents = 880, shift = 16
+   texture common/sky at (-112 -3040 -288)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 25079, s extents = 856, shift = 16
+   texture common/sky at (1760 384 -32)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 25079, s extents = 856, shift = 16
+   texture common/sky at (1760 384 -32)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30656, s extents = 1360, shift = 16
+   texture common/sky at (-1760 2400 -304)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30656, s extents = 1360, shift = 16
+   texture common/sky at (-1760 2400 -304)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30754, s extents = 1360, shift = 16
+   texture common/sky at (-1760 944.15466 -992)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30754, s extents = 1360, shift = 16
+   texture common/sky at (-1760 944.15466 -992)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30657, s extents = 896, shift = 16
+   texture common/sky at (-1760 -3040 -304)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30657, s extents = 896, shift = 16
+   texture common/sky at (-1760 -3040 -304)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30658, s extents = 1360, shift = 16
+   texture common/sky at (1760 2400 -304)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30658, s extents = 1360, shift = 16
+   texture common/sky at (1760 2400 -304)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30659, s extents = 1008, shift = 16
+   texture common/sky at (1760 -3040 -288)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30659, s extents = 1008, shift = 16
+   texture common/sky at (1760 -3040 -288)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30664, s extents = 880, shift = 16
+   texture common/sky at (-104 2400 -288)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30664, s extents = 880, shift = 16
+   texture common/sky at (-104 2400 -288)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 25114, s extents = 392, shift = 16
+   texture common/sky at (384 -3040 -64)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 25114, s extents = 392, shift = 16
+   texture common/sky at (384 -3040 -64)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29009, s extents = 504, shift = 16
+   texture common/sky at (-1760 512 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29009, s extents = 504, shift = 16
+   texture common/sky at (-1760 512 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30972, s extents = 880, shift = 16
+   texture common/sky at (1760 2400 -992)
+   surface normal (0 0 1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30972, t extents = 729, shift = 16
+   texture common/sky at (1760 2400 -992)
+   surface normal (0 0 1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30972, s extents = 880, shift = 16
+   texture common/sky at (1760 2400 -992)
+   surface normal (0 0 1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30972, t extents = 729, shift = 16
+   texture common/sky at (1760 2400 -992)
+   surface normal (0 0 1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29010, s extents = 896, shift = 16
+   texture common/sky at (-1760 384 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29010, s extents = 896, shift = 16
+   texture common/sky at (-1760 384 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 31060, s extents = 880, shift = 16
+   texture common/sky at (1760 -513.8771 -992)
+   surface normal (0 0 1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 31060, t extents = 997, shift = 16
+   texture common/sky at (1760 -513.8771 -992)
+   surface normal (0 0 1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 31060, s extents = 880, shift = 16
+   texture common/sky at (1760 -513.8771 -992)
+   surface normal (0 0 1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 31060, t extents = 997, shift = 16
+   texture common/sky at (1760 -513.8771 -992)
+   surface normal (0 0 1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29011, s extents = 336, shift = 16
+   texture common/sky at (-1760 2400 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29011, s extents = 336, shift = 16
+   texture common/sky at (-1760 2400 -64)
+   surface normal (1 0 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29017, s extents = 344, shift = 16
+   texture common/sky at (-1760 2400 -64)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 29017, s extents = 344, shift = 16
+   texture common/sky at (-1760 2400 -64)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30755, s extents = 1360, shift = 16
+   texture common/sky at (1760 -513.8771 -992)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30755, s extents = 1360, shift = 16
+   texture common/sky at (1760 -513.8771 -992)
+   surface normal (-1 -0 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30759, s extents = 880, shift = 16
+   texture common/sky at (1760 2400 -304)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30759, s extents = 880, shift = 16
+   texture common/sky at (1760 2400 -304)
+   surface normal (-0 -1 -0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30973, s extents = 880, shift = 16
+   texture common/sky at (-1760 -3040 -304)
+   surface normal (0 1 0)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 30973, s extents = 880, shift = 16
+   texture common/sky at (-1760 -3040 -304)
+   surface normal (0 1 0)
+WARNING: surface light 'war/lamp' at [980.1594 480.52692 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1056.5269 404.15936 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1072.0833 409.10913 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1072.0833 406.2807 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1064.305 399.91675 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1061.4766 399.91675 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [975.91675 488.3051 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [975.91675 485.47665 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [985.10913 496.08325 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [982.28076 496.08325 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-184 1760 328] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-184 1793 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-184 1820 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-184 1842 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1069.2549 402.74518 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-188 1864 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-184 1760 292] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1062.1838 418.3015 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1053.6985 409.81622 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [560 -330 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [978.7452 493.25482 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-184 1744 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [994.3015 486.18378 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [985.8163 477.6985 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [536 -330 197.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-184 1696 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-184 1646 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-170 1622 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [516 -330 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [800 -312 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [304 -330 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-222 1898 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [4 1600 319] has 0 intensity.
+WARNING: surface light 'war/lamp' at [952 -160 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-800 -312 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [280 -330 197.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-28 1600 319] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-952 -160 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [752 1252.7078 219.23595] has 0 intensity.
+WARNING: surface light 'war/lamp' at [752 1227.6176 211.20583] has 0 intensity.
+WARNING: surface light 'war/lamp' at [752 1194.9316 199.97719] has 0 intensity.
+WARNING: surface light 'war/lamp' at [752 1219.6176 208.53917] has 0 intensity.
+WARNING: surface light 'war/lamp' at [752 1285.6512 230.2171] has 0 intensity.
+WARNING: surface light 'war/lamp' at [260 -330 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 1244.1448 216.38158] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 1268.3683 224.78944] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-706.8125 2296 310.5625] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-272 -330 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [706.8125 2296 297.4375] has 0 intensity.
+WARNING: surface light 'war/lamp' at [706.8125 2296 310.5625] has 0 intensity.
+WARNING: surface light 'war/lamp' at [318 1934 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [710.5625 2296 301.1875] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-296 -330 197.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-316 -330 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [290.66666 1934 333.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [710.5625 2296 306.8125] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-752 1244.1448 216.38158] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-528 -330 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-552 -330 197.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [348 1934 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [697.4375 2296 301.1875] has 0 intensity.
+WARNING: surface light 'war/lamp' at [697.4375 2296 306.8125] has 0 intensity.
+WARNING: surface light 'war/lamp' at [701.1875 2296 297.4375] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-752 1268.3683 224.78944] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-752 1222.2842 209.42805] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-752 1198.76 201.25333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-752 1175.3959 193.13194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-752 1285.6512 230.2171] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-656 1252.7078 219.23595] has 0 intensity.
+WARNING: surface light 'war/lamp' at [701.1875 2296 310.5625] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-701.1875 2296 310.5625] has 0 intensity.
+WARNING: surface light 'war/lamp' at [811 1943 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-697.4375 2296 306.8125] has 0 intensity.
+WARNING: surface light 'war/lamp' at [797.3333 1929.3334 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1056.5269 404.15936 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [861.4142 1976 315.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [861.4142 1976 308.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [863.4142 1976 310.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [863.4142 1976 313.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [856.5858 1976 313.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [856.5858 1976 310.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [858.5858 1976 308.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-572 -330 200] has 0 intensity.
+WARNING: surface light 'war/lamp' at [395.31372 448 -97.94113] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-656 1227.6176 211.20583] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-395.31372 448 -97.941124] has 0 intensity.
+WARNING: surface light 'war/lamp' at [858.5858 1976 315.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [904 1900 329.89474] has 0 intensity.
+WARNING: surface light 'war/lamp' at [880 1924 325.05264] has 0 intensity.
+WARNING: surface light 'war/lamp' at [860 1940 321.0526] has 0 intensity.
+WARNING: surface light 'war/lamp' at [834 1918 320.6316] has 0 intensity.
+WARNING: surface light 'war/lamp' at [812 1892 321.05264] has 0 intensity.
+WARNING: surface light 'war/lamp' at [920 1880 333.6842] has 0 intensity.
+WARNING: surface light 'war/lamp' at [872 1832 333.68423] has 0 intensity.
+WARNING: surface light 'war/lamp' at [840 1860 327.3684] has 0 intensity.
+WARNING: surface light 'war/lamp' at [898 1854 334.1053] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 1893.4141 308.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 1895.4142 310.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 1895.4141 313.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-656 1194.9316 199.97719] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-980.1594 480.52692 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1072.0833 409.10913 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-710.5625 2296 306.8125] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-160 -2290.244 172.12198] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-160 -2321.244 187.62198] has 0 intensity.
+WARNING: surface light 'war/lamp' at [160 -2303.156 178.57802] has 0 intensity.
+WARNING: surface light 'war/lamp' at [160 -2272.156 163.07802] has 0 intensity.
+WARNING: surface light 'war/lamp' at [256 -2352 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [240 -2336 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1760 328] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 1888.5859 313.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 1888.5858 310.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 1890.5859 308.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 1890.5858 315.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 1893.4141 315.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-706 2162 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [720 2162 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-733.3333 2162 338.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [329 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [301.33334 2168 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [273 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [245.33333 2168 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [219 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [696 2162 338.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-676 2162 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [676 2162 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 1222.2842 209.42805] has 0 intensity.
+WARNING: surface light 'war/lamp' at [224 -2303.156 178.57802] has 0 intensity.
+WARNING: surface light 'war/lamp' at [224 -2272.156 163.07802] has 0 intensity.
+WARNING: surface light 'war/lamp' at [208 -2328 191] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 -2328 190.66667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [164 -2328 191] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-656 1219.6176 208.53917] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-656 1285.6512 230.2171] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-724 1296.75 233.91667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-676 1296.75 233.91667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 1198.76 201.25333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-608 1008 348] has 0 intensity.
+WARNING: surface light 'war/lamp' at [192 2168 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [385 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [250 -2416 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [818 2032 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [818 2056 338.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [818 2076 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1072.0833 406.2807 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1062.8909 399.91675 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1065.7192 399.91675 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-975.91675 486.89087 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-975.91675 489.7193 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-985.10913 496.08325 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-982.28076 496.08325 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-978.7452 493.25482 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-818 2032 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-818 2056 333.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-818 2076 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 1175.3959 193.13194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 1285.6512 230.2171] has 0 intensity.
+WARNING: surface light 'war/lamp' at [357.33334 2168 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [60 2232 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [106 2232 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [172 2184 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 1893.4141 308.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1067.8406 415.47308 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-991.47314 491.84064 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [250 -2392 210.66667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1072 544 348] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-985.8163 477.6985 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [598 2154 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [810 2154 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [598 1942 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [748 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [786 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [640 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [678 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [250 -2372 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [766 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [640 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [670 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [148 2208 293.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 1895.4142 310.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 1895.4141 313.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 1888.5859 313.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 1888.5858 310.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-994.3015 486.18378 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [824 2118 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [824 1978 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [584 2118 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [584 2048 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [584 1978 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-864 672 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 1127 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 1890.5859 308.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 1890.5858 315.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 1893.4141 315.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1069.2549 402.74518 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-752 1170 191.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1053.8752 409.993 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-128 -2392 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-128 -2364 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-128 -2340 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [92 -2400 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [816 394 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [816 502 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [832 394 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [684 1296.75 233.91667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 1150.6666 -277.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 1084 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 1192 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-80 1232 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [20 1248 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-36 1248 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [56 1248 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 1232 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 1138 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 1165.3334 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 1082 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [124 -2400 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-656 1170 191.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1052.52 408.6377 237.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1062.1838 418.3015 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [832 502 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [960 448 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-858.5858 1976 315.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-858.5858 1976 308.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-856.5858 1976 310.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-856.5858 1976 313.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-863.4142 1976 313.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-863.4142 1976 310.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-861.4142 1976 308.5858] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-861.4142 1976 315.4142] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-904 1900 329.89478] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-880 1924 325.05264] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-920 1880 333.68423] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 1109.3334 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-100 -2400 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-68 -2400 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [128 -2382 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [128 -2357.3333 170.66667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [732 1296.75 233.91667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [830 496 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-852 1848 329.89474] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-828 1872 325.05264] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-872 1832 333.6842] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-848 736 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [128 2228 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [128 -2340 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [144 -2336 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-7 -2368 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [20 -2368 170.66667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [28 -2368 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 -2384 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [48 -2384 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-144 -2336 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-256 -2352 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-240 -2336 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-224 -2303.156 178.57802] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-224 -2272.156 163.07802] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-176 -2328 191] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-200 -2328 190.66667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-220 -2328 191] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-250 -2416 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-250 -2392 205.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [818 496 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 1192 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-898 1854 334.1053] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-860 1940 321.05264] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-834 1918 320.6316] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2103 297] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2125.3333 293.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2090.6667 289.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [426 2154 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-250 -2372 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [256 -2448 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [60 -2560 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [92 -2560 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [156 -2528 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [188 -2528 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [220 -2500 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [252 -2468 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [112 -2544 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [830.5 509.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-752 736 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-812 1892 321.0526] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2086.6667 289.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2086.6667 302.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-69 -2560 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-41.333332 -2560 165.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [828.5 511.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [818.5 510.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [816.5 508.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [830 400 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-54 360 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2073.3333 289.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [90 1008 -240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-800 688 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-800 784 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 694 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-706.8125 2296 297.4375] has 0 intensity.
+WARNING: surface light 'war/lamp' at [818 400 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2073.3333 302.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2048 297] has 0 intensity.
+WARNING: surface light 'war/lamp' at [830.5 386.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [828.5 384.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [817.75 386.25 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [819.5 384.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [816.3333 387.66666 45.333332] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2048 290] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 2056 302.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [608 1008 348] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-758 760 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-824 694 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-842 760 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-758 712 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-776 778 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-842 712 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-824 778 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [380 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [848 736 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-701.1875 2296 297.4375] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-36 -2560 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [16 -2554 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-8 -2554 205.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-28 -2554 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-112 -2544 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [4 1536 287] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-28 1536 287] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 1550.522 294.261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 1571.792 305.22928] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-816 394 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [90 1032 -237.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [410 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 1982 297] has 0 intensity.
+WARNING: surface light 'war/lamp' at [440 1990.6666 289.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [426 1942 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-697.4375 2296 301.1875] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-710.5625 2296 301.1875] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-810 2154 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-598 1942 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-598 2154 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-810 1942 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [90 1052 -240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [54 360 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-256 -2448 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [271 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [752 736 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 1592.844 315.42197] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-816 502 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-90 1008 -240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-90 1032 -242.66667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-90 1052 -240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-151 -2528 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-174.66667 -2528 170.66667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-132 -2528 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [752 1170 191.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 1575.156 306.578] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-660 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 1541.678 289.83902] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-120 448 840] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 914 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [120 448 840] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-220 -2500 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [800 784 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-622 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 1548.208 293.43738] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 941.3333 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-512.6106 1056 409.46313] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-54 344 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-252 -2468 168] has 0 intensity.
+WARNING: surface light 'war/lamp' at [544 452 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-768 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-730 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-644 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 858 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-557.58685 1056 394.47104] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-581.3333 1056 386.8889] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-474.64874 1056 422.11707] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-512.6106 960 409.46313] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-557.58685 960 394.47104] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-581.3333 960 386.8889] has 0 intensity.
+WARNING: surface light 'war/lamp' at [253.33333 1928 293.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-614 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1793 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [54 344 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [544 420 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 885.3333 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 802 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 829.3333 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 746 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 773.3333 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 690 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 717.3333 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 634 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-544 452 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-544 420 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1820 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [64 352 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-832 394 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-832 502 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-817.5 509.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-819.5 511.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-830.5 386.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-828.5 384.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-818 496 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-830 496 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-474.64874 960 422.1171] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-463.25 1028 425.91666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-463.25 980 425.91666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1842 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [212 1888 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [246 1922 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1760 292] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1744 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-829.5 510.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 661.3333 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 968 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-767 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [800 688 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 694 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [758 760 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [822 384 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-822 384 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [822 512 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-822 512 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1749.3334 290.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [556 928 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1696 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [184 1646 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 466 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 493.33334 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 410 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 437.33334 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [96 520 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 928 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 904 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 872 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 848 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 816 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 792 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 760 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 736 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 704 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 680 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 636 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 968 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [116 1608 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [60 1608 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [150 1608 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [170 1622 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-270 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-64 352 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [48 358 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-831.5 508.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [90 560 -240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [90 584 -237.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-737.3333 2168 293.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-584 2118 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-584 2048 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [48 346 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-540 928 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [62.25 357.75 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-817.75 386.25 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [842 760 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1180 1242 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1212 1242 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1306 1136 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [540 928 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [60.5 359.5 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-373 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [63.666668 356.33334 877.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-397.33334 1928 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [62.25 346.25 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-354 1928 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-796 1114 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-828 1114 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [758 712 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-584 1978 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [776 778 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-824 2118 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-824 1978 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-275 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-556 928 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1306 1104 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [824 778 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [824 694 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [842 712 188] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 1170 191.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-688 2052.8 240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-717.3333 2077.3333 240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-717.3333 2034.6666 240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [9.6 1787.2 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [40 1850.6666 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-45.333332 1832 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-45.333332 1746.6666 208] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1306 1124 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1306 1092 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-819.5 384.5 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-816.3333 387.66666 42.666668] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-818 400 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-830 400 44] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-960 448 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1180 448 388] has 0 intensity.
+WARNING: surface light 'war/lamp' at [720 2052.8 240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [60.5 344.5 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [690.6667 2077.3333 240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [63.666668 347.66666 874.6667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [690.6667 2034.6666 240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [90 604 -240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-99 2232 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-72 2232 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [864 224 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 358 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 346 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-248 2168 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-90 560 -240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-90 584 -242.66667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-90 604 -240] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1180 1242 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1212 1242 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1184 448 392] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-61.75 358.25 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1056 320 392] has 0 intensity.
+WARNING: surface light 'war/lamp' at [796 1114 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [828 1114 400] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 416 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 480 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 496 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1056 320 392] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-63.5 356.5 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-60.333332 359.66666 877.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-62.25 346.25 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-60.5 344.5 876] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-63.666668 347.66666 877.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-106 554 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1188 448 396] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-331 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-50 2232 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-160 2196 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-134 2222 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [512.6106 1056 409.46313] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 520 -277.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 540 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-864 224 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 -569.77814 22.14507] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 -543.5287 5.7100267] has 0 intensity.
+WARNING: surface light 'war/lamp' at [864 672 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [556 32 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-185.33333 2170.6667 293.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-128 2228 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [557.58685 1056 394.47104] has 0 intensity.
+WARNING: surface light 'war/lamp' at [106 342 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [581.3333 1056 386.8889] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 448 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [474.64874 1056 422.1171] has 0 intensity.
+WARNING: surface light 'war/lamp' at [540 32 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [544 -320 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [288 -320 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [106 554 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-106 342 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [44 328 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-322 1934 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 448 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-16 420 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-16 476 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [16 420 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [512.6106 960 409.46313] has 0 intensity.
+WARNING: surface light 'war/lamp' at [566.8684 960 391.3772] has 0 intensity.
+WARNING: surface light 'war/lamp' at [540.78253 960 399.73917] has 0 intensity.
+WARNING: surface light 'war/lamp' at [474.64874 960 422.11707] has 0 intensity.
+WARNING: surface light 'war/lamp' at [463.25 1028 425.91666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [463.25 980 425.91666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [16 476 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [991.47314 491.84064 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1067.8406 415.47308 236] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-304 2168 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1072 544 348] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-387 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-360 2168 298.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 -569.77814 22.14507] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-28 464 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 -543.5287 5.7100267] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-28 432 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [16 2226 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-349.33334 1934 333.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-292 1934 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [28 432 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [28 464 -261] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 434 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 458.66666 -282.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 476 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 368 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-8 2226 338.66666] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-733.17163 518.8284 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-216 2168 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [742.82837 386.82843 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [738.82837 505.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [738.82837 518.8284 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [742.82837 509.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [742.8284 514.8284 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [729.17163 509.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [729.1716 514.8284 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [82 328 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [16 452.8 752] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-13.333333 477.33334 752] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-13.333333 434.66666 752] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-440 2118 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-733.1716 390.82843 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-733.17163 505.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-729.17163 509.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-729.1716 514.8284 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-742.82837 509.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-742.8284 514.8284 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-738.82837 505.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-738.8284 518.8284 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-733.17163 441.17157 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-733.17163 454.82843 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-729.17163 445.17157 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-729.1716 450.82843 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-742.82837 445.17157 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-742.8284 450.82843 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-738.82837 441.17157 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-516 928 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [516 928 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-120 384 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-120 422 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-75 1608 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 1608 293.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-131 1608 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-104 1608 293.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-38 1608 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [206 -2264 159] has 0 intensity.
+WARNING: surface light 'war/lamp' at [181.33333 -2264 159.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [164 -2264 159] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-178 -2264 159] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-202.66667 -2264 159.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-220 -2264 159] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-160 -2265.3333 159.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [224 -2265.3333 159.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [160 -2265.3333 159.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-224 -2265.3333 159.33333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [16 -2459.2 128] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-13.333333 -2434.6667 128] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-13.333333 -2477.3333 128] has 0 intensity.
+WARNING: surface light 'war/lamp' at [186 -2416 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [198 -2416 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [192 -2422 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [192 -2410 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [187.5 -2411.5 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [196.5 -2420.5 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [196.5 -2411.5 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [187.5 -2420.5 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-198 -2416 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-186 -2416 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-192 -2422 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-192 -2410 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-196.5 -2411.5 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-187.5 -2420.5 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-187.5 -2411.5 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-196.5 -2420.5 8] has 0 intensity.
+WARNING: surface light 'war/lamp' at [733.17163 505.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [733.1716 518.8284 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [738.82837 441.17157 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [738.82837 454.82843 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [742.82837 445.17157 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-540 32 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [733.17163 441.17157 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [733.1716 454.82843 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [729.17163 381.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [738.82837 377.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [738.8284 390.82843 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [742.82837 381.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [729.1716 386.82843 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [733.17163 377.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [733.1716 390.82843 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-544 -320 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-556 32 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-64 328 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-26 328 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [44 568 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [82 568 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-738.8284 454.82843 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-440 2048 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [742.8284 450.82843 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [729.17163 445.17157 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-288 -320 156] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-28 2226 336] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-64 568 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-26 568 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [120 483 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [120 508 805.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-440 1978 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-426 2154 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-426 1942 296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [31 352 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [6.6666665 352 -277.33334] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-36 352 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [56 352 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-80 368 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 400 -280] has 0 intensity.
+WARNING: surface light 'war/lamp' at [120 530 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [120 375 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-120 470.66666 805.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [120 400 805.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [120 422 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-120 497 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-120 530 808] has 0 intensity.
+WARNING: surface light 'war/lamp' at [729.1716 450.82843 -440] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-733.17163 377.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-729.1716 381.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-729.1716 386.82843 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-742.8284 386.82843 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-738.82837 377.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-742.82837 381.17157 -376] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-738.8284 390.82843 -376] has 0 intensity.
+0 surface light points in use.
+map uses color: true
+lightmap size (total): 23666640
+Lighting Completed.
+
+0 switchable light styles (32 max)
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard.bsp as Quake II BSP IBSP:38
+389.283s seconds elapsed
+0 empty lightmaps
+
+

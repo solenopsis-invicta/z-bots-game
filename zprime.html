@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Z-PRIME Test</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #e9d8ff; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  #start { position: fixed; inset: 0; display: grid; place-items: center; background: #000; z-index: 30; cursor: pointer; letter-spacing: .4em; font-size: 13px; }
+  #start b { display: block; font-size: 34px; letter-spacing: .5em; margin-bottom: 18px; color: #c08bff; text-shadow: 0 0 24px rgba(176,123,255,.8); }
+  #keys { position: fixed; right: 14px; bottom: 12px; z-index: 25; font-size: 10px; letter-spacing: .2em; opacity: .45; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="start"><div><b>Z-PRIME</b>CLICK TO START THE LINK</div></div>
+<div id="keys">R RESTART · V VOICE · N NARRATION ON/OFF · M MUTE</div>
+<script type="module">
+// Standalone test page: just the Z-PRIME world, its narration (same lines + voices as the game),
+// and the bloom. Run from the dev server: http://localhost:8099/zprime.html
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { ZPrimeWorld } from './src/zprime.js';
+import { RobotAudio } from './src/sfx.js';
+import { VoicePlayer } from './src/voice.js';
+import { Cinema } from './src/dialogue.js';
+import { ZPRIME } from './src/story.js';
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const audio = new RobotAudio(new THREE.PerspectiveCamera());
+const world = new ZPrimeWorld(audio);
+const voice = new VoicePlayer(audio);
+const cinema = new Cinema();
+cinema.fade(false, 0.01);
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(world.scene, world.camera));
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.32, 0.8, 0.95));
+composer.addPass(new OutputPass());
+addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); composer.setSize(innerWidth, innerHeight); });
+
+let narrate = true, run = 0;
+async function narration() {
+  const my = ++run;
+  await new Promise((r) => setTimeout(r, 1400));
+  for (const [who, text] of ZPRIME) {
+    if (my !== run || !narrate) return;
+    const v = voice.say(who, text);
+    await cinema.show('Z-PRIME', text, { voice: v, skippable: true, onSkip: () => voice.stop() });
+  }
+  cinema.hide();
+  if (my === run) cinema.banner('LINK TO Z-PRIME ESTABLISHED', 3.4);
+}
+function restart() { voice.stop(); cinema.hide(); world.reset(); narration(); }
+
+document.getElementById('start').addEventListener('click', (e) => {
+  e.currentTarget.remove();
+  audio.unlock();
+  restart();
+});
+addEventListener('keydown', (e) => {
+  if (e.code === 'KeyR') restart();
+  if (e.code === 'KeyV') { const v = voice.cycleXeno(); cinema.showPrompt(`VOICE: <b>${v.toUpperCase()}</b>`); setTimeout(() => cinema.hidePrompt(), 1500); }
+  if (e.code === 'KeyN') { narrate = !narrate; if (!narrate) { run++; voice.stop(); cinema.hide(); } else narration(); }
+  if (e.code === 'KeyM') audio.toggleMute();
+});
+
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(clock.getDelta(), 1 / 20);
+  world.update(dt);
+  try { audio.loopLevel('drone', 1); } catch { /* not unlocked yet */ }
+  composer.render();
+});
+</script>
+</body>
+</html>

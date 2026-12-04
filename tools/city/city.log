@@ -1,0 +1,107 @@
+---- qbsp / ericw-tools 2.0.0-alpha11 ----
+
+--- Options Summary ---
+    "bsp2" was set to "1" (from command line)
+
+Input file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/city/city.map
+Output file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/city/city.bsp
+
+INFO: using built-in palette.
+      105 entities
+       21 unique textures
+      206 texinfos
+    1,502 unique planes
+
+INFO: world extents calculated to 8864 units
+      381 brushes
+    2,286 sides
+
+            0 texture frames added
+WARNING: unable to find texture skip
+Processing hull 0...
+    375 SOLID brushes
+      6 SKY brushes
+    381 brushes total
+    2,286 visible sides
+INFO: calculating BSP for 381 brushes with 2286 sides
+      381 brushes
+    2,286 visible faces
+    16,372 nodes
+    10,110 expensive split nodes
+     6,262 mid-split nodes
+    16,373 leaves
+     6,503 SOLID leafs
+     3,135 SKY leafs
+     6,735 EMPTY leafs
+    16,373 leafs total
+    28 max tree height
+    17 avg tree height
+    42 tiny portals
+    61,679 tree portals
+    3,295 outside leaves
+    0 detail filled leafs
+      381 brushes
+    1,696 visible faces
+      590 non-visible faces
+    1,811 nodes
+      272 non-visible nodes
+    1,811 expensive split nodes
+    1,812 leaves
+      640 SOLID leafs
+      116 SKY leafs
+    1,056 EMPTY leafs
+    1,812 leafs total
+    29 max tree height
+    14 avg tree height
+    8 tiny portals
+    9,343 tree portals
+    158 outside leaves
+    0 detail filled leafs
+    8 tiny portals
+    9,343 tree portals
+    6,580 sides visible
+    3,492 makefaces
+      762 merged
+    6,317 subdivided
+    126 nodes pruned
+    8 tiny portals
+    1,014 player-occupiable leaves
+    1,014 clusters of leaves
+    3,888 vis portals
+      898 EMPTY leafs
+      116 SKY leafs
+      672 SOLID leafs
+    1,686 leafs total
+    29 max tree height
+    14 avg tree height
+     9,468 edges added by tjunctions
+     8,954 faces optimized through MWT
+    27,376 triangles computed from MWT
+     2,605 faces created via optimization of MWT triangles
+    25,255 edges
+    11,559 faces
+Processing hull 1...
+Processing hull 2...
+Writing city.bsp as Quake BSP2 bsp2
+Wrote city.bsp
+
+count   lump name    byte size 
+      1 models               64
+   1833 planes            36660
+  13671 vertexes         164052
+   1685 nodes             74140
+    168 texinfos           6720
+  11559 faces            323652
+   4260 clipnodes         51120
+   1015 leafs             44660
+  12487 marksurfaces      49948
+  25256 edges            202048
+  50494 surfedges        201976
+     21 textures         403448
+        lightdata             0
+        visdata               0
+        entdata            8545
+
+1.603s seconds elapsed
+
+

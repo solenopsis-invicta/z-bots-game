@@ -1,0 +1,171 @@
+---- qbsp / ericw-tools 2.0.0-alpha11 ----
+
+--- Options Summary ---
+    "gamedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/game" (from command line)
+    "basedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas" (from command line)
+    "q2bsp" was set to "1" (from command line)
+    "chop" was set to "1" (from game target)
+    "maxedges" was set to "0" (from game target)
+
+Input file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map
+Output file: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard.bsp
+
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/game'
+using basedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+WARNING: Couldn't locate texture for skip
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1168]: repairing invalid texture projection ("common/caulk" near -1888 -3168 -1120)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1169]: repairing invalid texture projection ("common/caulk" near -1888 -3168 -1120)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1172]: repairing invalid texture projection ("common/caulk" near 1888 2528 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1173]: repairing invalid texture projection ("common/caulk" near 1888 2528 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1176]: repairing invalid texture projection ("common/caulk" near -1888 -3168 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1177]: repairing invalid texture projection ("common/caulk" near -1888 -3168 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1180]: repairing invalid texture projection ("common/caulk" near 1888 2528 1584)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1181]: repairing invalid texture projection ("common/caulk" near 1888 2528 1584)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1184]: repairing invalid texture projection ("common/caulk" near -1888 -3168 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1185]: repairing invalid texture projection ("common/caulk" near -1888 -3168 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1188]: repairing invalid texture projection ("common/caulk" near -1856 2528 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1189]: repairing invalid texture projection ("common/caulk" near -1856 2528 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1192]: repairing invalid texture projection ("common/caulk" near 1856 -3168 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1193]: repairing invalid texture projection ("common/caulk" near 1856 -3168 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1196]: repairing invalid texture projection ("common/caulk" near 1888 2528 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1197]: repairing invalid texture projection ("common/caulk" near 1888 2528 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1200]: repairing invalid texture projection ("common/caulk" near -1856 -3168 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1201]: repairing invalid texture projection ("common/caulk" near -1856 -3168 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1204]: repairing invalid texture projection ("common/caulk" near 1856 -3136 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1205]: repairing invalid texture projection ("common/caulk" near 1856 -3136 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1208]: repairing invalid texture projection ("common/caulk" near -1856 2496 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1209]: repairing invalid texture projection ("common/caulk" near -1856 2496 -1088)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1212]: repairing invalid texture projection ("common/caulk" near 1856 2528 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 1213]: repairing invalid texture projection ("common/caulk" near 1856 2528 1552)
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 296]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 305]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 932]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 2491]: brush has multiple face contents (SOLID vs WATER | TRANSLUCENT | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 2500]: brush has multiple face contents (SOLID vs WATER | TRANSLUCENT | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 17710]: brush has multiple face contents (MIST | DETAIL vs SOLID), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 17719]: brush has multiple face contents (MIST | DETAIL vs SOLID), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 17728]: brush has multiple face contents (MIST | DETAIL vs SOLID), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 17737]: brush has multiple face contents (MIST | DETAIL vs SOLID), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 17746]: brush has multiple face contents (MIST | DETAIL vs SOLID), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 21927]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 21936]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 21945]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 21954]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 21963]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 21972]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+WARNING: /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard_q2.map[line 21981]: brush has multiple face contents (SOLID vs MIST | DETAIL), the former will be used.
+      359 entities
+       27 unique textures
+      732 texinfos
+    6,492 unique planes
+
+INFO: world extents calculated to 6360 units
+     2,049 brushes
+    13,646 sides
+     4,939 side bevels
+
+Processing map...
+       30 PLAYERCLIP | MONSTERCLIP | DETAIL brushes
+    1,943 SOLID brushes
+    1,973 brushes total
+    13,174 visible sides
+INFO: calculating BSP for 1973 brushes with 13174 sides
+chopped 1973 brushes into 1947
+    26 brushes swallowed
+    56 brushes created from the chompening
+     1,947 brushes
+    11,246 visible faces
+     1,732 non-visible faces
+    43,610 nodes
+     7,217 non-visible nodes
+    34,745 expensive split nodes
+     8,865 mid-split nodes
+    43,611 leaves
+       833 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+       427 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+    22,131 SOLID leafs
+    20,220 EMPTY leafs
+    43,611 leafs total
+    34 max tree height
+    20 avg tree height
+    171 tiny portals
+    171,672 tree portals
+    6,058 outside leaves
+    0 detail filled leafs
+    1,947 brushes
+    8,058 visible faces
+    4,920 non-visible faces
+    14,906 nodes
+     4,539 non-visible nodes
+    14,906 expensive split nodes
+    14,907 leaves
+       504 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+       286 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+     8,441 SOLID leafs
+     5,676 EMPTY leafs
+    14,907 leafs total
+    49 max tree height
+    20 avg tree height
+    49 tiny portals
+    68,314 tree portals
+    683 outside leaves
+    0 detail filled leafs
+    2 areas
+    1 area portals
+    49 tiny portals
+    68,314 tree portals
+WARNING: 373 sides not found (use -verbose to display)
+    45,162 sides visible
+    21,226 makefaces
+     7,184 merged
+    10,479 subdivided
+    5,359 nodes pruned
+    11 tiny portals
+     5,279 player-occupiable leaves
+     5,108 clusters of leaves
+    18,971 vis portals
+      288 SOLID | PLAYERCLIP | MONSTERCLIP leafs
+    4,993 EMPTY leafs
+      286 PLAYERCLIP | MONSTERCLIP | DETAIL leafs
+    3,981 SOLID leafs
+    9,548 leafs total
+    49 max tree height
+    19 avg tree height
+    22,621 edges added by tjunctions
+    22,970 faces optimized through MWT
+    68,945 triangles computed from MWT
+     6,675 faces created via optimization of MWT triangles
+    68,021 edges
+    31,061 faces
+     1,947 total brushes
+    17,611 total brush sides
+     8,165 total leaf brushes
+       270 optimized brush side texinfos
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard.bsp as Quake II BSP IBSP:38
+Wrote /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/longyard.bsp
+
+count   lump name    byte size 
+     60 models             2880
+   6723 planes           134460
+  35168 vertexes         422016
+  10003 nodes            280084
+    715 texinfos          54340
+  31153 faces            623060
+  10064 leafs            281792
+  34694 leaffaces         69388
+   8252 leafbrushes       16504
+  68258 edges            273032
+ 132851 surfedges        531404
+   2023 brushes           24276
+  18149 brushsides        72596
+      3 areas                24
+      1 areaportals           8
+        lightdata             0
+        visdata               0
+        entdata           16111
+
+5.844s seconds elapsed
+
+

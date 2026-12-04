@@ -1,0 +1,3 @@
+Rounding Error by Skies912 -- from Quetoo (github.com/jdolan/quetoo-data),
+licensed CC BY-SA 3.0 (LICENSE-map.txt). This retextured build is a derivative and is shared under the same license.
+Materials: Poly Haven (polyhaven.com), CC0. Hazard stripes, lamp panels and sky: procedural, made for this game.

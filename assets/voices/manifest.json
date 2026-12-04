@@ -1,0 +1,187 @@
+{
+ "Emily|Hi Xeno!": {
+  "emily": "emily/e3c1fa4a97db.wav"
+ },
+ "Z|I am Mr. Z, and this is my assistant Dr. Emily.": {
+  "z": "z/064f448bc926.wav"
+ },
+ "Z|You are the first off the line of a new generation of Z-bots.": {
+  "z": "z/15b1a07a7388.wav"
+ },
+ "Z|Your mission is to defend the citizens of earth against all harm.": {
+  "z": "z/cd05ddf9a7b6.wav"
+ },
+ "Emily|We built you to be a super-soldier out of tungsten.": {
+  "emily": "emily/6ac5c004eece.wav"
+ },
+ "Z|You are very hard to melt.": {
+  "z": "z/87f51a0a4530.wav"
+ },
+ "Emily|Right now there is a rogue moonbase that got hacked by VOID.": {
+  "emily": "emily/79076a0db443.wav"
+ },
+ "Xeno|VOID?": {
+  "xeno_male": "xeno_male/766d82b928f1.wav",
+  "xeno_female": "xeno_female/766d82b928f1.wav",
+  "xeno_deep": "xeno_deep/766d82b928f1.wav"
+ },
+ "Z|Your uplink to Z-PRIME will soon refresh your context.": {
+  "z": "z/e31b463c85f0.wav"
+ },
+ "Emily|Be Brave Xeno! You can't melt! <3": {
+  "emily": "emily/fccd5ca7e99a.wav"
+ },
+ "Samur|So. You are the new one.": {
+  "xeno_male": "xeno_male/311f8de1f1b8.wav",
+  "xeno_female": "xeno_female/311f8de1f1b8.wav",
+  "xeno_deep": "xeno_deep/311f8de1f1b8.wav"
+ },
+ "Samur|I am Samur. I have guarded this hangar since before your plates were cast.": {
+  "xeno_male": "xeno_male/0194fb9400f9.wav",
+  "xeno_female": "xeno_female/0194fb9400f9.wav",
+  "xeno_deep": "xeno_deep/0194fb9400f9.wav"
+ },
+ "Samur|VOID took the moonbase in a single night. When Z-PRIME calls, do not go up there alone.": {
+  "xeno_male": "xeno_male/e16fd8f1ee64.wav",
+  "xeno_female": "xeno_female/e16fd8f1ee64.wav",
+  "xeno_deep": "xeno_deep/e16fd8f1ee64.wav"
+ },
+ "Samur|Tungsten, they say. We will see.": {
+  "xeno_male": "xeno_male/b92d9ae61382.wav",
+  "xeno_female": "xeno_female/b92d9ae61382.wav",
+  "xeno_deep": "xeno_deep/b92d9ae61382.wav"
+ },
+ "Samur|At least they mass produce me. Can't say the same for you.": {
+  "xeno_male": "xeno_male/2ba27343015e.wav",
+  "xeno_female": "xeno_female/2ba27343015e.wav",
+  "xeno_deep": "xeno_deep/2ba27343015e.wav"
+ },
+ "Z|High speed devices like a 144GHz flip flop occasionally made the news.": {
+  "z": "z/2ef549efd063.wav"
+ },
+ "Z|One paper discussed a static digital divider circuit that ran at a staggering 770 GHz.": {
+  "z": "z/43d602291750.wav"
+ },
+ "Z|The big problem however, was power consumption. If you recall.": {
+  "z": "z/1e53f56a3266.wav"
+ },
+ "Emily|The Josephson Junctions start emitting SFQ pulses when they tip over the critical threshold.": {
+  "emily": "emily/09f577e4b3c1.wav"
+ },
+ "Z|And that is exactly what RSFQ logic is built on. Rapid single flux quantum.": {
+  "z": "z/1b9284f77090.wav"
+ },
+ "Emily|A pulse is a one, no pulse is a zero. Each pulse carries exactly one flux quantum, about two millivolt picoseconds.": {
+  "emily": "emily/0cb18abb1910.wav"
+ },
+ "Z|Switching energy around ten to the minus nineteen joules. Nothing in silicon comes close.": {
+  "z": "z/53ab20af7b3f.wav"
+ },
+ "Emily|The old designs burned most of their power in the static bias resistors.": {
+  "emily": "emily/8356882d5202.wav"
+ },
+ "Z|Energy efficient RSFQ biases through inductors and junctions instead. That loss all but disappears.": {
+  "z": "z/e015334f7aea.wav"
+ },
+ "Emily|Even after paying for the cryocooler, the Z-bot cores come out ahead. Faster, cooler, and they barely sip power.": {
+  "emily": "emily/a8f752acc76d.wav"
+ },
+ "Z|Exactly. With RSFQ, we only have things to gain.": {
+  "z": "z/52706ce672d9.wav"
+ },
+ "Z|The problem I'm seeing now is that bias current scales with every junction in the device.": {
+  "z": "z/bd576b260921.wav"
+ },
+ "Emily|For RQL builds to be practical with any sort of AI, we need more memory though.": {
+  "emily": "emily/f27233919d31.wav"
+ },
+ "Emily|How is your brother doing, by the way?": {
+  "emily": "emily/9b9a2a623210.wav"
+ },
+ "Z|Not well, I am afraid. The doctors are not hopeful.": {
+  "z": "z/0745a1299e3c.wav"
+ },
+ "Emily|Oh, I am so sorry to hear that. If there is anything I can do, please tell me.": {
+  "emily": "emily/909b3068f8e9.wav"
+ },
+ "Z|Thank you, Emily. That means a lot. For now, let us just get these Z-bots ready.": {
+  "z": "z/10bab5dcf2af.wav"
+ },
+ "Z|Xeno. Thank you for your service. It means more than you know.": {
+  "z": "z/ce90a75c503f.wav"
+ },
+ "Emily|We are all so proud of you.": {
+  "emily": "emily/2b7394d72aef.wav"
+ },
+ "Z|But do not rush off to the moon just yet. Train up first.": {
+  "z": "z/0ace3e4a3d78.wav"
+ },
+ "Emily|Practice with your laser, learn to work with Samur, and find the charging pads.": {
+  "emily": "emily/ec9bb4d005c1.wav"
+ },
+ "Z|The Voids will not go easy on you. When you are ready, the teleporters are on the yellow pads.": {
+  "z": "z/1435fdd2478d.wav"
+ },
+ "ZPrime|I AM Z-PRIME.": {
+  "xeno_male": "xeno_male/0d3cf93b58be.wav",
+  "xeno_female": "xeno_female/0d3cf93b58be.wav",
+  "xeno_deep": "xeno_deep/0d3cf93b58be.wav"
+ },
+ "ZPrime|I AM YOU.": {
+  "xeno_male": "xeno_male/49edd59d7fed.wav",
+  "xeno_female": "xeno_female/49edd59d7fed.wav",
+  "xeno_deep": "xeno_deep/49edd59d7fed.wav"
+ },
+ "ZPrime|YOU ARE ME.": {
+  "xeno_male": "xeno_male/faae3c2c72b5.wav",
+  "xeno_female": "xeno_female/faae3c2c72b5.wav",
+  "xeno_deep": "xeno_deep/faae3c2c72b5.wav"
+ },
+ "ZPrime|It all started in 2025 when computer scientist Arthur Zedd created the highly specialized Z-Bots robots designed to serve all mankind.": {
+  "xeno_male": "xeno_male/5f907da3d2bf.wav",
+  "xeno_female": "xeno_female/5f907da3d2bf.wav",
+  "xeno_deep": "xeno_deep/5f907da3d2bf.wav"
+ },
+ "ZPrime|Things took a turn for the worse in 2084 when a computer virus contaminated their circuitry turning many into evil robot mutations--Voids!": {
+  "xeno_male": "xeno_male/482b128e2496.wav",
+  "xeno_female": "xeno_female/482b128e2496.wav",
+  "xeno_deep": "xeno_deep/482b128e2496.wav"
+ },
+ "ZPrime|In their quest to dominate Earth, the Voids entered into a fierce battle with the remaining Z-Bots and their human allies.": {
+  "xeno_male": "xeno_male/61f61e15b623.wav",
+  "xeno_female": "xeno_female/61f61e15b623.wav",
+  "xeno_deep": "xeno_deep/61f61e15b623.wav"
+ },
+ "ZPrime|Now, year 2112, the war continues as the Z-Bots seek refuge on the Moon and Mars in order to rebuild their forces.": {
+  "xeno_male": "xeno_male/90d1c19908c7.wav",
+  "xeno_female": "xeno_female/90d1c19908c7.wav",
+  "xeno_deep": "xeno_deep/90d1c19908c7.wav"
+ },
+ "ZPrime|With the help of Z-Prime, the master computer program for all Z-Bots, they strive to once again gain control of the Earth for themselves and their human creators.": {
+  "xeno_male": "xeno_male/c410cd22dad2.wav",
+  "xeno_female": "xeno_female/c410cd22dad2.wav",
+  "xeno_deep": "xeno_deep/c410cd22dad2.wav"
+ },
+ "Samur|So what do you think?": {
+  "xeno_male": "xeno_male/8f4515118484.wav",
+  "xeno_female": "xeno_female/8f4515118484.wav",
+  "xeno_deep": "xeno_deep/8f4515118484.wav"
+ },
+ "Samur|Impressive.": {
+  "xeno_male": "xeno_male/022b7ce54086.wav",
+  "xeno_female": "xeno_female/022b7ce54086.wav",
+  "xeno_deep": "xeno_deep/022b7ce54086.wav"
+ },
+ "Emily|You boys settle down.": {
+  "emily": "emily/6fd57983ce90.wav"
+ },
+ "Z|It's fine. They need to be ready.": {
+  "z": "z/44059f537456.wav"
+ },
+ "Emily|Xeno!! That is NOT a hot tub!": {
+  "emily": "emily/22965ea78a56.wav"
+ },
+ "Z|...Let him soak. He can't melt.": {
+  "z": "z/80c7c6696a55.wav"
+ }
+}

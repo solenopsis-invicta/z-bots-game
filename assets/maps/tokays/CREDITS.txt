@@ -1,0 +1,3 @@
+Tokay's Towers by Panjoo (+ TRaK), Quetoo remake of Quake 2's q2dm2 -- see README-tokays.txt.
+Retextured for Z-Bots: materials from Poly Haven (polyhaven.com), CC0: rusty_metal_02, rusty_metal_03, rusty_metal_sheet, metal_plate, metal_plate_02, green_metal_rust, rust_coarse_01, metal_grate_rusty, rusty_corrugated_iron, chipped_concrete, concrete_debris, burned_ground_01, dirty_concrete, anti_slip_concrete, concrete_block_wall.
+Hazard stripes, lamp panels, water and sky: procedural, made for this game.

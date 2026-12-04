@@ -1,0 +1,115 @@
+{
+ "dims": {
+  "common/caulk": [
+   64,
+   64
+  ],
+  "common/clip": [
+   64,
+   64
+  ],
+  "common/dust": [
+   64,
+   64
+  ],
+  "common/sky": [
+   64,
+   64
+  ],
+  "war/anti_slip_concrete": [
+   128,
+   128
+  ],
+  "war/burned_ground_01": [
+   128,
+   128
+  ],
+  "war/chipped_concrete": [
+   128,
+   128
+  ],
+  "war/concrete_block_wall": [
+   128,
+   128
+  ],
+  "war/concrete_debris": [
+   128,
+   128
+  ],
+  "war/dirty_concrete": [
+   128,
+   128
+  ],
+  "war/green_metal_rust": [
+   128,
+   128
+  ],
+  "war/hazard": [
+   128,
+   128
+  ],
+  "war/lamp": [
+   128,
+   128
+  ],
+  "war/metal_grate_rusty": [
+   128,
+   128
+  ],
+  "war/metal_plate": [
+   128,
+   128
+  ],
+  "war/metal_plate_02": [
+   128,
+   128
+  ],
+  "war/rust_coarse_01": [
+   128,
+   128
+  ],
+  "war/rusty_corrugated_iron": [
+   128,
+   128
+  ],
+  "war/rusty_metal_02": [
+   128,
+   128
+  ],
+  "war/rusty_metal_03": [
+   128,
+   128
+  ],
+  "war/rusty_metal_sheet": [
+   128,
+   128
+  ],
+  "war/water": [
+   128,
+   128
+  ]
+ },
+ "ext": {
+  "war/anti_slip_concrete": ".jpg",
+  "war/burned_ground_01": ".jpg",
+  "war/chipped_concrete": ".jpg",
+  "war/concrete_block_wall": ".jpg",
+  "war/concrete_debris": ".jpg",
+  "war/dirty_concrete": ".jpg",
+  "war/green_metal_rust": ".jpg",
+  "war/hazard": ".jpg",
+  "war/lamp": ".jpg",
+  "war/metal_grate_rusty": ".jpg",
+  "war/metal_plate": ".jpg",
+  "war/metal_plate_02": ".jpg",
+  "war/rust_coarse_01": ".jpg",
+  "war/rusty_corrugated_iron": ".jpg",
+  "war/rusty_metal_02": ".jpg",
+  "war/rusty_metal_03": ".jpg",
+  "war/rusty_metal_sheet": ".jpg",
+  "war/water": ".jpg"
+ },
+ "glow": {
+  "war/lamp": "war/lamp.jpg"
+ }
+}

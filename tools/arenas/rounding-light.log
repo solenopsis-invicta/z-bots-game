@@ -1,0 +1,362 @@
+---- light / ericw-tools 2.0.0-alpha11 ----
+LoadBSPFile: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.bsp'
+BSP is version Quake II BSP IBSP:38
+using gamedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/game'
+using basedir: '/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas'
+LoadPCXPalette: Failed to load 'pics/colormap.pcx'.
+INFO: using built-in palette.
+Loading extended texinfo flags from /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.texinfo.json...
+Loading extended content flags from /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.content.json...
+122 entities read, 53 are lights.
+
+--- Options Summary ---
+    "gamedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/game" (from command line)
+    "basedir" was set to "/home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas" (from command line)
+    "range" was set to "1.000000" (from game target)
+    "light" was set to "22.000000" (from map)
+    "minlight_color" was set to "170 150 130" (from map)
+    "dirt" was set to "1" (from map)
+    "dirtdepth" was set to "96.000000" (from map)
+    "dirtscale" was set to "1.500000" (from map)
+    "minlight_dirt" was set to "1" (from command line)
+    "bounce" was set to "1" (from game target)
+    "bouncestyled" was set to "1" (from game target)
+    "bouncescale" was set to "0.850000" (from game target)
+    "bouncecolorscale" was set to "0.500000" (from game target)
+    "surflightscale" was set to "0.650000" (from game target)
+    "surflightskyscale" was set to "0.650000" (from game target)
+    "sunlight" was set to "190.000000" (from map)
+    "sunlight_color" was set to "255 196 150" (from map)
+    "sunlight2" was set to "70.000000" (from map)
+    "sunlight2_color" was set to "150 140 135" (from map)
+    "sunlight_dirt" was set to "1.000000" (from command line)
+    "sunlight2_dirt" was set to "1.000000" (from command line)
+    "sunlight_mangle" was set to "0.52654076 0.3686878 -0.76604444" (from map)
+    "surflight_radiosity" was set to "1" (from game target)
+
+Embree_TraceInit: Embree version: 4.4.0
+Embree_TraceInit: 
+	93 sky faces
+	32296 solid faces
+	0 filtered faces
+	0 shadow-casting skip faces
+SetupLights: 53 initial lights
+SetupLights: 53 after surface lights
+SetupLights: 53 after jittering
+Final count: 53 lights, 66 suns in use.
+       48 dirtmap vectors
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 19728, t extents = 264, shift = 16
+   texture common/sky at (-448 -773.6842 1024)
+   surface normal (-0 -0 -1)
+WARNING: Bad surface extents (may not load in vanilla Q1 engines):
+   surface 19728, t extents = 264, shift = 16
+   texture common/sky at (-448 -773.6842 1024)
+   surface normal (-0 -0 -1)
+WARNING: surface light 'war/lamp' at [-416 -546.5438 624] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -594 617.34784] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -596.75 551.7138] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 1504 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-240 112 760] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-496 624 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-240 -80 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-240 -80 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-240 80 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-240 80 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 1056 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-624 496 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -583.11255 517.9167] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-240 -112 760] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-208 160 768] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-168 -32 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-168 -32 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-168 32 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-168 32 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-224 48 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-224 48 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 64 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 64 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-224 -48 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-224 -48 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 -64 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-96 -64 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-80 -240 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-80 -240 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-112 -240 760] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-172 -196 768] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-224 -144 778.6667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-496 -624 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-412.42105 -611.5789 631.13043] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-432 -496 624] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-624 -496 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 0 356] has 0 intensity.
+WARNING: surface light 'war/lamp' at [280 -736 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [216 -736 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [216 -736 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [280 -736 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [407.45264 -616.54736 589.8783] has 0 intensity.
+WARNING: surface light 'war/lamp' at [344 -680 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [344 -680 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [408 -616 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -538.1063 589.4046] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-432 -496 598.9123] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 -736 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -580 586.6667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-432 -496 541.2281] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-426.66666 -501.33334 574.76025] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -528 564] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-680 -344 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-680 -344 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-616 -408 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-616 -408 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-480 -448 580.1579] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-490.66666 -437.33334 533.5439] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1056 0 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -528.8003 526.49835] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-469.33334 -458.66666 629.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 -1056 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 596.75 551.7138] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 583.11255 517.9167] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -529.28674 547.6303] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-1504 0 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [280 736 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -540.53674 552.1698] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-472 -456 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-501.33334 -426.66666 517.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [216 736 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [216 736 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [280 736 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [296 728 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [369.05264 654.9474 589.8783] has 0 intensity.
+WARNING: surface light 'war/lamp' at [360 664 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [296 728 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-556.5299 416 600.5998] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -551.8302 524.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -557.1995 517.9167] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -580 586.6667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -596.75 551.7138] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 -583.11255 517.9167] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 -1504 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-168 -736 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-232 -736 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-232 -736 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-168 -736 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-407.45264 -616.54736 589.8783] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-344 -680 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-344 -680 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-408 -616 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [0 736 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 0 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -563.4562 624] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -517.3333 629.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -607.27484 620.4638] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 559.4562 624] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 607.27484 620.4638] has 0 intensity.
+WARNING: surface light 'war/lamp' at [432 496 624] has 0 intensity.
+WARNING: surface light 'war/lamp' at [432 -496 624] has 0 intensity.
+WARNING: surface light 'war/lamp' at [412.42105 -611.5789 631.13043] has 0 intensity.
+WARNING: surface light 'war/lamp' at [412.42105 611.5789 631.13043] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 580 586.6667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -538.1063 589.4046] has 0 intensity.
+WARNING: surface light 'war/lamp' at [432 -496 598.9123] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 541.724 587.9448] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 516.82355 589.6326] has 0 intensity.
+WARNING: surface light 'war/lamp' at [432 496 598.9123] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 551.8302 563.46326] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 568.1698 524.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 559.0023 518.4026] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 538.73706 563.2231] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 524.0552 550.662] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 536.88745 517.9167] has 0 intensity.
+WARNING: surface light 'war/lamp' at [432 496 550.9123] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-432 496 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-432 496 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [432 -496 541.2281] has 0 intensity.
+WARNING: surface light 'war/lamp' at [426.66666 -501.33334 574.76025] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -528 564] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -528.8003 526.49835] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -529.28674 547.6303] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -540.53674 552.1698] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-595.4198 416 597.1694] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-519.9534 416 579.6303] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-526.4026 416 543.0023] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-540.53674 416 552.1698] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 594.1765 563.5625] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -551.8302 524.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-568.1698 416 563.46326] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-568.1698 416 524.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-581.26294 416 563.2231] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-594.70374 416 546.1296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-601.913 416 517.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-578.0828 416 520.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-539.8723 416 520.4375] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-523.25 416 533.7061] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-480 448 560.1579] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-490.66666 437.33334 608.2105] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-472 456 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-501.33334 426.66666 517.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-556.5299 -416 600.5998] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-595.4198 -416 597.1694] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-519.9534 -416 579.6303] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-526.4026 -416 543.0023] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-296 728 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 574.5044 612.75] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 598.8421 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 534.8783 605.4046] has 0 intensity.
+WARNING: surface light 'war/lamp' at [496 624 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 580 522.6667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1056 0 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-540.53674 -416 552.1698] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-568.1698 -416 563.46326] has 0 intensity.
+WARNING: surface light 'war/lamp' at [594.1765 416 563.5625] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 551.8302 563.46326] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 551.8302 524.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-568.1698 -416 524.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [416 -557.1995 517.9167] has 0 intensity.
+WARNING: surface light 'war/lamp' at [574.5044 416 612.75] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-360 664 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [168 -32 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [168 -32 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [1504 0 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 538.73706 563.2231] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 525.29626 546.1296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-581.26294 -416 563.2231] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-591.1997 -416 523.17206] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-664 360 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-664 360 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-360 664 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-296 728 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-80 240 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-80 240 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-112 240 760] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-152 216 768] has 0 intensity.
+WARNING: surface light 'war/lamp' at [598.8421 416 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 168 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 168 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 168 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 168 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [168 32 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 518.087 517.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-597.3823 -416 558.2245] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-720 304 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [480 -448 576] has 0 intensity.
+WARNING: surface light 'war/lamp' at [469.33334 -458.66666 629.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [480 -448 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-720 304 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 0 476] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 541.9172 520.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 558.76953 518.4026] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-539.8723 -416 520.4375] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-523.25 -416 533.7061] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 280 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 216 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 216 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 280 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 -168 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 -232 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 -232 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-736 -168 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [534.8783 416 605.4046] has 0 intensity.
+WARNING: surface light 'war/lamp' at [624 496 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [168 32 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-416 541.3338 514.62006] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-616 408 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-616 408 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-168 736 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [240 112 760] has 0 intensity.
+WARNING: surface light 'war/lamp' at [579.46326 416 535.8302] has 0 intensity.
+WARNING: surface light 'war/lamp' at [496 -624 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [551.8302 416 563.46326] has 0 intensity.
+WARNING: surface light 'war/lamp' at [551.8302 416 524.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [538.73706 416 563.2231] has 0 intensity.
+WARNING: surface light 'war/lamp' at [240 80 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [624 -496 194] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-232 736 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-232 736 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-168 736 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [240 80 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [112 240 760] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 240 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 240 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 -80 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [525.29626 416 546.1296] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 -168 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [518.087 416 517.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-32 -168 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 -224 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 -224 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 -112 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 224 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 -168 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [240 -80 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 -112 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [541.9172 416 520.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [570.96985 416 520.4375] has 0 intensity.
+WARNING: surface light 'war/lamp' at [581.6153 416 530.4969] has 0 intensity.
+WARNING: surface light 'war/lamp' at [48 224 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 224 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [32 -168 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [240 -112 760] has 0 intensity.
+WARNING: surface light 'war/lamp' at [172 196 768] has 0 intensity.
+WARNING: surface light 'war/lamp' at [240 -80 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 -80 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [224 -48 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [480 448 576] has 0 intensity.
+WARNING: surface light 'war/lamp' at [48 224 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [469.33334 458.66666 629.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [224 -48 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [196 -172 768] has 0 intensity.
+WARNING: surface light 'war/lamp' at [472 456 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [48 -224 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [501.33334 426.66666 517.3333] has 0 intensity.
+WARNING: surface light 'war/lamp' at [144 -224 778.6667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [48 -224 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 112 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 80 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [224 48 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [224 48 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [112 -240 760] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 -240 744] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 -240 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [224 144 778.6667] has 0 intensity.
+WARNING: surface light 'war/lamp' at [80 80 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [-48 112 680] has 0 intensity.
+WARNING: surface light 'war/lamp' at [594.1765 -416 563.5625] has 0 intensity.
+WARNING: surface light 'war/lamp' at [574.5044 -416 612.75] has 0 intensity.
+WARNING: surface light 'war/lamp' at [598.8421 -416 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [534.8783 -416 605.4046] has 0 intensity.
+WARNING: surface light 'war/lamp' at [579.46326 -416 535.8302] has 0 intensity.
+WARNING: surface light 'war/lamp' at [551.8302 -416 563.46326] has 0 intensity.
+WARNING: surface light 'war/lamp' at [551.8302 -416 524.53674] has 0 intensity.
+WARNING: surface light 'war/lamp' at [538.73706 -416 563.2231] has 0 intensity.
+WARNING: surface light 'war/lamp' at [528.8003 -416 523.17206] has 0 intensity.
+WARNING: surface light 'war/lamp' at [522.6177 -416 558.2245] has 0 intensity.
+WARNING: surface light 'war/lamp' at [570.96985 -416 520.4375] has 0 intensity.
+WARNING: surface light 'war/lamp' at [581.6153 -416 530.4969] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 -368 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [720 -304 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [720 -304 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 -168 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 -368 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [720 304 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [720 304 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 368 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [656 368 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 -232 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 -232 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 -168 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 280 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 216 584] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 216 520] has 0 intensity.
+WARNING: surface light 'war/lamp' at [736 280 520] has 0 intensity.
+0 surface light points in use.
+map uses color: true
+lightmap size (total): 8220864
+Lighting Completed.
+
+0 switchable light styles (32 max)
+Writing /home/solenopsis/Documents/deepseek-harness/default-workspace/robot-game/tools/arenas/rounding.bsp as Quake II BSP IBSP:38
+287.513s seconds elapsed
+0 empty lightmaps
+
+

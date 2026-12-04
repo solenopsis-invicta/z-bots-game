@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Z-BOTS</title>
+<style>
+  :root {
+    --c: #5ff3ff;
+    --c-dim: rgba(95, 243, 255, 0.45);
+    --r: #ff3b52;
+    --ink: #d8eef3;
+    --panel: rgba(6, 12, 18, 0.55);
+    --line: rgba(95, 243, 255, 0.22);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #04070d; color: var(--ink); overflow: hidden;
+    font-family: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace; }
+  #app { position: fixed; inset: 0; }
+  canvas { display: block; }
+
+  .vignette { position: fixed; inset: 0; pointer-events: none; z-index: 2;
+    background: radial-gradient(ellipse at 50% 44%, transparent 42%, rgba(0,0,0,.5) 100%); }
+  .scanlines { position: fixed; inset: 0; pointer-events: none; z-index: 2; opacity: .04;
+    background: repeating-linear-gradient(0deg, #9ff 0 1px, transparent 1px 3px); }
+
+  #hud { position: fixed; inset: 0; z-index: 3; pointer-events: none;
+    font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
+
+  .panel { position: fixed; pointer-events: none; }
+  .micro { font-size: 11px; letter-spacing: .28em; color: var(--c-dim); margin-bottom: 6px; }
+
+  /* top left */
+  .tl { top: 28px; left: 32px; }
+  .tl h1 { margin: 0; font-size: 40px; line-height: .9; letter-spacing: .28em; font-weight: 700;
+    color: #eaffff; text-shadow: 0 0 22px rgba(95,243,255,.35); }
+  .tl .sub { margin-top: 8px; font-size: 11px; letter-spacing: .34em; color: var(--c-dim); }
+  .tl .bar { width: 190px; height: 2px; margin: 14px 0 12px;
+    background: linear-gradient(90deg, var(--c), rgba(95,243,255,0)); opacity: .8; }
+  .stat { display: flex; align-items: center; gap: 8px; font-size: 11px; color: rgba(216,238,243,.55); }
+  .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--c);
+    box-shadow: 0 0 8px var(--c); animation: pulse 2.4s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+
+  /* top right */
+  .tr { top: 28px; right: 32px; text-align: right; border-right: 1px solid var(--line); padding-right: 14px; }
+  .tr .row { display: flex; justify-content: flex-end; gap: 18px; font-size: 11px; margin: 5px 0;
+    color: rgba(216,238,243,.42); letter-spacing: .16em; }
+  .tr .row b { color: var(--c); font-weight: 500; min-width: 52px; }
+
+  /* bottom left */
+  .bl { bottom: 26px; left: 32px; }
+  .keys { display: grid; grid-template-columns: auto 1fr; gap: 7px 12px; align-items: center;
+    font-size: 11px; color: rgba(216,238,243,.5); letter-spacing: .12em; }
+  kbd { display: inline-block; min-width: 20px; text-align: center; padding: 3px 5px;
+    border: 1px solid var(--line); border-radius: 2px; color: var(--ink);
+    background: rgba(95,243,255,.05); font-family: inherit; font-size: 11px; }
+
+  /* animation lab */
+  .lab { top: 50%; right: 32px; transform: translateY(-50%); width: 196px; pointer-events: auto;
+    padding: 16px 14px; background: linear-gradient(180deg, rgba(6,12,18,.72), rgba(6,12,18,.38));
+    border: 1px solid var(--line); backdrop-filter: blur(6px);
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%); }
+  .lab::before { content: ""; position: absolute; left: -1px; top: -1px; width: 26px; height: 26px;
+    border-left: 1px solid var(--c); border-top: 1px solid var(--c); opacity: .8; }
+  .lab button { display: flex; justify-content: space-between; align-items: center; width: 100%;
+    margin: 5px 0; padding: 8px 10px; font: inherit; font-size: 11px; letter-spacing: .18em;
+    text-transform: uppercase; color: rgba(216,238,243,.62); cursor: pointer;
+    background: rgba(95,243,255,.03); border: 1px solid rgba(95,243,255,.14);
+    transition: all .18s ease; text-align: left; }
+  .lab button span { color: var(--c-dim); font-size: 10px; }
+  .lab button:hover { color: #fff; border-color: rgba(95,243,255,.5); background: rgba(95,243,255,.09); }
+  .lab button.active { color: #031014; background: var(--c); border-color: var(--c);
+    box-shadow: 0 0 18px rgba(95,243,255,.35); }
+  .lab button.active span { color: rgba(3,16,20,.6); }
+  .lab .hint { margin-top: 10px; font-size: 10px; letter-spacing: .2em; color: rgba(216,238,243,.28); text-align: center; }
+
+  /* state chip */
+  .state { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%);
+    font-size: 11px; letter-spacing: .34em; color: var(--c); opacity: .85;
+    padding: 7px 16px; border: 1px solid var(--line);
+    background: rgba(6,12,18,.5); clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
+  .state::before { content: "◈ "; opacity: .6; }
+
+  /* loader */
+  #loader { position: fixed; inset: 0; z-index: 20; background: #000; display: grid; place-items: center;
+    transition: opacity .8s ease; }
+  #loader.gone { opacity: 0; pointer-events: none; }
+  .loadInner { text-align: center; visibility: hidden; }   /* plain black: the title screen shows the loading progress */
+  .loadInner .logo { font-size: 34px; letter-spacing: .5em; font-weight: 700; color: #eaffff;
+    text-shadow: 0 0 30px rgba(95,243,255,.4); margin-right: -.5em; }
+  .loadInner .track { width: 240px; height: 2px; margin: 20px auto 12px; background: rgba(95,243,255,.12); }
+  .loadInner .fill { height: 100%; width: 0%; background: var(--c); box-shadow: 0 0 10px var(--c);
+    transition: width .2s ease; }
+  .loadInner .txt { font-size: 10px; letter-spacing: .32em; color: var(--c-dim); }
+
+  @media (max-width: 860px) {
+    .tr, .lab { display: none; }
+    .tl h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="vignette"></div>
+<div class="scanlines"></div>
+
+<div id="hud">
+  <header class="panel tl">
+    <div class="micro">UNIT // X7-09 · HANGAR DECK</div>
+    <h1>XENO</h1>
+    <div class="sub">CRIMSON-BLUE MECH WARRIOR</div>
+    <div class="bar"></div>
+    <div class="stat"><i class="dot"></i><span>NEURAL LINK</span><b id="link" style="color:var(--c)">STABLE</b></div>
+  </header>
+
+  <div class="panel tr">
+    <div class="micro">DIAGNOSTICS</div>
+    <div class="row"><span>CORE</span><b id="core">98.2%</b></div>
+    <div class="row"><span>SERVO</span><b id="servo">NOMINAL</b></div>
+    <div class="row"><span>DRIVE</span><b id="drive">IDLE</b></div>
+    <div class="row"><span>FPS</span><b id="fps">--</b></div>
+  </div>
+
+  <div class="panel bl">
+    <div class="micro">CONTROLS</div>
+    <div class="keys">
+      <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><span>WALK ROBOT</span>
+      <span><kbd>SHIFT</kbd></span><span>RUN</span>
+      <span><kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd></span><span>ORBIT CAMERA</span>
+      <span><kbd>DRAG</kbd> / <kbd>WHEEL</kbd></span><span>LOOK / ZOOM</span>
+            <span><kbd>Q</kbd></span><span>INTERACT</span>
+            <span><kbd>V</kbd></span><span>XENO VOICE</span>
+            <span><kbd>TAB</kbd></span><span>SWITCH ROBOT</span>
+      <span><kbd>1</kbd>–<kbd>8</kbd></span><span>ANIMATION TESTS</span>
+      <span><kbd>P</kbd></span><span>POSE LIMBS / HEAD</span>
+      <span><kbd>M</kbd></span><span>MUTE SOUND</span>
+      <span><kbd>C</kbd></span><span>FIRST PERSON</span>
+      <span><kbd>F</kbd></span><span>LASER (HOLD)</span>
+      <span><kbd>R</kbd></span><span>ROCKET (SAMUR)</span>
+      <span><kbd>⌫</kbd> / <kbd>H</kbd></span><span>RESET / HIDE HUD</span>
+    </div>
+  </div>
+
+  <aside class="panel lab">
+    <div class="micro">ANIMATION LAB</div>
+    <button data-anim="idle"><span>01</span>IDLE</button>
+    <button data-anim="scan"><span>02</span>OPTIC SCAN</button>
+    <button data-anim="nod"><span>03</span>AFFIRMATIVE</button>
+    <button data-anim="shake"><span>04</span>NEGATIVE</button>
+    <button data-anim="power"><span>05</span>CORE SURGE</button>
+    <button data-anim="look"><span>06</span>TRACK CAMERA</button>
+    <button data-anim="arms"><span>07</span>ARM SWING</button>
+    <button data-anim="walk"><span>08</span>WALK</button>
+    <div class="hint">HEAD + ARM RIG · P TO POSE</div>
+  </aside>
+
+  <div class="state" id="stateChip">IDLE</div>
+</div>
+
+<div id="loader">
+  <div class="loadInner">
+    <div class="track"><div class="fill" id="loadFill"></div></div>
+    <div class="txt" id="loadTxt">ESTABLISHING NEURAL LINK…</div>
+  </div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "/node_modules/three/build/three.module.js",
+    "three/addons/": "/node_modules/three/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

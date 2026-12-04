@@ -1,0 +1,15 @@
+{
+	diffusemap gehenna/light4
+	roughness 1.06
+	hardness 2.50
+	specularity 2.37
+	parallax 2.46
+	{
+		texture gehenna/light4_fx
+		blend src_alpha one
+	}
+	{
+		color 1.00 1.00 1.00 1.00
+		flare flare_2
+	}
+}
