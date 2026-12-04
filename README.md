@@ -29,6 +29,13 @@ between robots, Void units and EDF space troopers on an arena floating in deep s
 Key hints are on screen. In Super Melee: `Tab` switches between your teammates, `C` crouches (EDF),
 `B` tapped unsticks you and held resets the battle, and `Esc` opens the pause menu.
 
+## Credits
+
+- **[solenopsis-invicta](https://github.com/solenopsis-invicta)**: creator, game design, characters and story
+- **Claude** (Anthropic), via [Claude Code](https://claude.com/claude-code): programming contributor
+
+Third-party artists are credited in the `CREDITS.md` files under `assets/`.
+
 ## Licence
 
 The game's code is free software: you can redistribute it and/or modify it under the terms of the
