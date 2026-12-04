@@ -33,6 +33,7 @@ for (const d of ['build', 'examples/jsm']) copyTree(join(ROOT, 'node_modules/thr
 cpSync(join(ROOT, 'node_modules/three/LICENSE'), join(GAME, 'node_modules/three/LICENSE'));
 cpSync(join(ROOT, 'desktop/main.js'), join(STAGE, 'main.js'));
 cpSync(join(ROOT, 'desktop/README.txt'), join(STAGE, 'README.txt'));
+cpSync(join(ROOT, 'LICENSE'), join(STAGE, 'LICENSE.GPL-3.0.txt'));                    // (the game's own licence)
 const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
 writeFileSync(join(STAGE, 'package.json'), JSON.stringify({ name: 'z-bots', productName: 'Z-BOTS', version: pkg.version, description: 'Z-BOTS', author: 'Z-BOTS', main: 'main.js' }, null, 2));
 console.log(`staged ${files} files, ${(bytes / 1e6).toFixed(0)} MB of game`);
@@ -43,6 +44,7 @@ const paths = await packager({ dir: STAGE, out: OUT, name: 'Z-BOTS', executableN
   electronVersion: ev, overwrite: true, asar: false, prune: false, appVersion: pkg.version, appCopyright: 'Z-BOTS' });
 for (const p of paths) {
   cpSync(join(STAGE, 'README.txt'), join(p, 'README.txt'));
+  cpSync(join(STAGE, 'LICENSE.GPL-3.0.txt'), join(p, 'LICENSE.GPL-3.0.txt'));
   const name = p.split(sep).pop();
   if (name.includes('win32')) {
     rmSync(`${p}.zip`, { force: true });
