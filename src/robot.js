@@ -13,6 +13,40 @@ const wrapAngle = (a) => Math.atan2(Math.sin(a), Math.cos(a));
 const damp = (a, b, lambda, dt) => a + (b - a) * (1 - Math.exp(-lambda * dt));
 const easeOut = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
 
+/** phosphor glow: every strongly red part of the paint gives off its own red light. Normally it breathes slowly; while
+ *  the robot overheats it flashes like an aircraft beacon. Done in the shader from the paint colour (no extra texture),
+ *  so it follows the paint exactly on every asset tier. U = the robot's own { uGlowT, uBeacon } uniforms. */
+function phosphor(m, U) {
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, U);
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', '#include <common>\nattribute float aGlow;\nvarying float vGlow;')
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvGlow = aGlow;');
+    sh.fragmentShader = sh.fragmentShader
+      .replace('#include <common>', '#include <common>\nuniform float uGlowT, uBeacon;\nvarying float vGlow;')
+      .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+      {
+        vec3 c = diffuseColor.rgb;                                  // (linear paint colour)
+        // how red this spot is: saturated reds only (not the blues, whites, or pinkish silver), times its zone's strength
+        float d = c.r - max(c.g, c.b);
+        float red = smoothstep(0.06, 0.20, d) * smoothstep(0.55, 0.8, d / max(c.r, 1e-3)) * vGlow;
+        // calm: a slow breath (4.5 s) up to the same peak, lingering low
+        float br = pow(0.5 - 0.5 * cos(uGlowT * 6.2832 / 4.5), 1.6);
+        float calm = 0.9 + 5.3 * br;
+        // overheating: a steady glow plus a beacon flash every 1.2 s (sharp rise, quick fade)
+        float ph = fract(uGlowT / 1.2);
+        float hot = 1.2 + 5.0 * smoothstep(0.0, 0.025, ph) * exp(-ph * 9.0);
+        totalEmissiveRadiance += c * vec3(1.0, 0.55, 0.6) * red * mix(calm, hot, uBeacon);   // glows its own red (a touch hot)
+      }`)
+      // zones stronger than 1 (the face) shine less: the silver round it stops flaring brighter than the glow
+      .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
+      { float dull = mix(1.0, 0.3, clamp(vGlow - 1.0, 0.0, 1.0));
+        reflectedLight.directSpecular *= dull; reflectedLight.indirectSpecular *= dull; }`);
+  };
+  m.customProgramCacheKey = () => 'phosphor-red';
+  m.needsUpdate = true;
+}
+
 const MODEL_CACHE = new Map();                 // model url -> the loaded glTF (kept untouched; robots clone it)
 
 export class Xeno {
@@ -93,6 +127,27 @@ export class Xeno {
       o.castShadow = true;
       o.receiveShadow = true;
       const mats = Array.isArray(o.material) ? o.material : [o.material];
+      // where it glows: redGlow = { part: true (all its red) | { x, y, z: [min, max], strength } (a box, in the model
+      // file's own coordinates; strength > 1 glows harder and shines less) }; each vertex gets that weight (computed
+      // once per geometry, shared by every copy)
+      let zone = null;
+      if (this.char.redGlow) for (let p = o; p && zone === null; p = p.parent) if (p.name in this.char.redGlow) zone = this.char.redGlow[p.name];
+      if (zone && !o.geometry.attributes.aGlow) {
+        const M = new THREE.Matrix4().copy(model.matrixWorld).invert().multiply(o.matrixWorld);
+        const pos = o.geometry.attributes.position, w = new Float32Array(pos.count), v = new THREE.Vector3();
+        const inR = (r, x) => !r || (x >= r[0] && x <= r[1]);
+        for (let i = 0; i < pos.count; i++) {
+          if (zone === true) { w[i] = 1; continue; }
+          v.fromBufferAttribute(pos, i).applyMatrix4(M);
+          w[i] = inR(zone.x, v.x) && inR(zone.y, v.y) && inR(zone.z, v.z) ? (zone.strength ?? 1) : 0;
+        }
+        o.geometry.setAttribute('aGlow', new THREE.BufferAttribute(w, 1));
+      }
+      if (zone) {                                    // (its own copies: each robot glows on its own clock and heat)
+        this.glowU ||= { uGlowT: { value: 0 }, uBeacon: { value: 0 } };
+        for (let k = 0; k < mats.length; k++) { mats[k] = mats[k].clone(); phosphor(mats[k], this.glowU); }
+        o.material = Array.isArray(o.material) ? mats : mats[0];
+      }
       for (const m of mats) {
         m.envMapIntensity = 0.9;
         if (m.normalScale) m.normalScale.set(1, 1);
@@ -233,6 +288,12 @@ export class Xeno {
   update(dt, t, camera, move) {
     if (!this.ready) return;
     this.time = t;
+    if (this.glowU) {
+      // the beacon while overheating (thermal emergency, or the hull hot enough to steam); ?? lets a page force it
+      const v = this.vitals, hot = this.forceBeacon ?? !!(v && (v.emerg || v.s?.hull > 120));
+      this.glowU.uGlowT.value = t;
+      this.glowU.uBeacon.value = damp(this.glowU.uBeacon.value, hot ? 1 : 0, 4, dt);
+    }
     this.stateT += dt;
 
     // ---- locomotion ------------------------------------------------------

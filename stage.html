@@ -26,7 +26,7 @@
 </script>
 </head>
 <body>
-<div id="load">LOADING EDF TROOPER…</div>
+<div id="load">LOADING…</div>
 <div id="info"></div>
 <div id="anim">
   <h3>EDF TROOPER · MOVES</h3>
@@ -46,9 +46,18 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { NPCManager } from './src/npcs.js';
 import { setKTXRenderer } from './src/ktx.js';
 import { setStance, fire, updateRifle } from './src/riflepose.js';
+import { Xeno } from './src/robot.js';
+import { CHARS } from './src/chars.js';
+// ?bot=xeno (or any robot id in src/chars.js): a robot on the stage instead of the trooper, with its lab moves
+const BOT = new URLSearchParams(location.search).get('bot');
+let bot = null;
 
 const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
@@ -64,6 +73,12 @@ scene.environmentIntensity = 0.35;
 const camera = new THREE.PerspectiveCamera(38, innerWidth / innerHeight, 0.05, 200);
 camera.position.set(2.2, 1.6, 3.4);
 const controls = new OrbitControls(camera, renderer.domElement);
+// bloom: the brightest pixels (glows, flashes, the visor) gaussian-blurred into a soft halo
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.9, 0.7, 0.9);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
 controls.enableDamping = true; controls.target.set(0, 1.0, 0);
 scene.add(new THREE.HemisphereLight(0xdbeeff, 0x1a2028, 1.1));
 const sun = new THREE.DirectionalLight(0xffffff, 2.3);
@@ -263,9 +278,46 @@ addEventListener('keydown', (e) => {
   if (e.code === 'KeyF') document.getElementById('a_fire').click();
   if (e.code === 'KeyT') shootComputer();
 });
-addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); composer.setSize(innerWidth, innerHeight); });
+
+async function loadBot(id) {
+  const C = CHARS[id];
+  if (!C) throw new Error('no robot "' + id + '" (try ' + Object.keys(CHARS).join(', ') + ')');
+  document.getElementById('load').textContent = 'LOADING ' + C.name + '…';
+  document.title = 'Animation Stage · ' + C.name;
+  bot = new Xeno(scene, { char: { ...C, start: [0, 0, 0] }, onPower: () => { boomLight.position.set(0, 1, 0); boomLight.color.set(0x5fd7ff); boomLight.intensity = 30; } });
+  await bot.load(C.asset);
+  bot.root.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  // its moves (the lab's animation tests), on buttons and 1-8
+  const BM = [['idle', 'IDLE'], ['scan', 'OPTIC SCAN'], ['nod', 'AFFIRMATIVE'], ['shake', 'NEGATIVE'], ['power', 'CORE SURGE'], ['look', 'TRACK CAMERA'], ['arms', 'ARM DEMO'], ['walk', 'WALK DEMO']];
+  const panel = document.getElementById('anim');
+  panel.innerHTML = `<h3>${C.name} · MOVES</h3><div class="grid" id="bmoves">${BM.map(([k, n], i) => `<button data-s="${k}">${i + 1} ${n}</button>`).join('')}</div>
+    ${bot.glowU ? `<div class="row"><button id="b_hot">9 OVERHEAT</button></div>` : ''}
+    <label><span>Speed</span><output id="o_bspd">1.00×</output><input id="b_spd" type="range" min="0.2" max="2" step="0.05" value="1"></label>
+    <div class="note">${C.name} from the game (src/robot.js), with the moves from the robot lab.</div>`;
+  const pick = (k) => { bot.play(k); panel.querySelectorAll('#bmoves button').forEach((b) => b.classList.toggle('on', b.dataset.s === k)); };
+  panel.querySelectorAll('#bmoves button').forEach((b) => b.addEventListener('click', () => pick(b.dataset.s)));
+  // the glow: breathing slowly, or (overheating) flashing like an aircraft beacon
+  const hotBtn = document.getElementById('b_hot');
+  const hot = () => { if (!hotBtn) return; bot.forceBeacon = !bot.forceBeacon; hotBtn.classList.toggle('on', bot.forceBeacon); };
+  if (hotBtn) { bot.forceBeacon = false; hotBtn.addEventListener('click', hot); }
+  const bs = document.getElementById('b_spd');
+  bs.addEventListener('input', () => { speed = +bs.value; document.getElementById('o_bspd').textContent = speed.toFixed(2) + '×'; });
+  addEventListener('keydown', (e) => {                // (ahead of the trooper's keys: they don't apply here)
+    const n = ['Digit1', 'Digit2', 'Digit3', 'Digit4', 'Digit5', 'Digit6', 'Digit7', 'Digit8'].indexOf(e.code);
+    if (n >= 0) { pick(BM[n][0]); e.stopImmediatePropagation(); }
+    else if (e.code === 'Digit9') { hot(); e.stopImmediatePropagation(); }
+    else if (['Space', 'KeyZ', 'KeyX', 'KeyC', 'KeyF', 'Digit0'].includes(e.code)) e.stopImmediatePropagation();
+  }, true);
+  document.getElementById('keys').textContent = 'DRAG ORBIT · WHEEL ZOOM · 1-8 MOVES · 9 OVERHEAT · T SHOOT THE COMPUTER · R AUTO-ROTATE';
+  info.innerHTML = `<b>${C.name}</b><br>${C.unit || ''}<br>height ${C.height} m`;
+  controls.target.set(0, C.height * 0.55, 0);
+  document.getElementById('load').remove();
+  pick('idle');
+}
 
 async function load() {
+  if (BOT) return loadBot(BOT);
   mgr = new NPCManager(scene, { collider: null, npcSpots: [] }, []);
   await mgr.load(['spacer_m']);
   npc = mgr.spawn('spacer_m', new THREE.Vector3(0, 0, 0), 0);
@@ -281,6 +333,7 @@ async function load() {
 const clock = new THREE.Clock();
 renderer.setAnimationLoop(() => {
   const dt = Math.min(clock.getDelta(), 1 / 20) * speed;
+  if (bot) { bot.update(dt, clock.elapsedTime, camera, { x: 0, y: 0, run: false }); boomLight.intensity *= Math.exp(-dt * 6); }
   if (npc) {
     if (demo) {
       demoT += dt;
@@ -305,7 +358,7 @@ renderer.setAnimationLoop(() => {
   }
   updateBoom(dt);
   controls.update();
-  renderer.render(scene, camera);
+  composer.render();
 });
 load().catch((e) => { document.getElementById('load').textContent = 'LOAD FAILED: ' + e.message; console.error(e); });
 </script>

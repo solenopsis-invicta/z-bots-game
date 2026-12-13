@@ -11,6 +11,12 @@ export const CHARS = {
   xeno: {
     id: 'xeno',
     name: 'XENO',
+    // red paint that glows (phosphor: src/robot.js), by part; a box is in the model file's coordinates (height -1..1, +z front)
+    redGlow: {
+      Body: true,                                                     // just the chest: its red oval and triangles
+      // (also tried, and set aside -- the face inside the visor, mirror-matched about its centre line x -0.0175:
+      //  Head: { x: [-0.165, 0.13], y: [0.46, 0.70], z: [0, 1], strength: 2.5 }; the gun's red rings: ForearmR: { y: [-1, -0.15] })
+    },
     unit: 'UNIT // X7-09 · HANGAR DECK',
     sub: 'CRIMSON-BLUE MECH WARRIOR',
     asset: './assets/xeno_split.glb',

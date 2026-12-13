@@ -9,13 +9,13 @@ import { LOW } from './tier.js';
 
 const FIGHTERS = [
   { id: 'xeno', name: 'XENO', maker: 'zedd',
-    lore: "Xeno is the latest model of fighting robot from Zedd Dynamics, a subsidiary of IT&L Inc, Earth's largest corporation, boasting the brightest minds from every field of science and engineering. Much of his technology is proprietary, but advertised is his superconducting core, impeccable tactical decision making, piloting abilities, and of course a high-wattage laser weapon and all-new tungsten armor. Zedd Dynamics has marketed him as a titan among robots who will deliver Earth's people from many perils." },
+    lore: "Xeno is the latest model of fighting robot from Zedd Dynamics, a subsidiary of IT&L Inc., Earth's largest corporation, boasting the brightest minds from every field of science and engineering. Much of his technology is proprietary, but advertised are his superconducting core, impeccable tactical decision-making, piloting abilities, and of course a high-wattage laser weapon and all-new tungsten armor. Zedd Dynamics has marketed him as a titan among robots, one who will deliver Earth's people from many perils." },
   { id: 'samur', name: 'SAMUR', maker: 'zedd',
     lore: "Samur is considered the world's most reliable fighting robot. Manufactured by Zedd Dynamics in 2110, it boasts capabilities that represent the absolute prime of human robotics ingenuity. A burning laser and rocket launcher have made it a staple in militaries around the solar system. Its long-running production line, relative affordability, frequent security patches, and sharp artificial intellectual faculties have not been superseded by any later model. Thousands of human beings have called this robot their hero, as it has saved more lives than any other." },
   { id: 'krobarr', name: 'KROBARR', maker: 'antilunar',
     lore: "This bizarre robot is manufactured by AntiLunar. A prominent transhumanist named Krosby Barker traded his humanity for power in the year 2101 when he chose to become a powerful cyborg. No one knows where he is today, but the AntiLunar space station is defended by armies of these robots, each made in his very likeness. Studying the remains of such robots has not given any clues about his whereabouts to date." },
   { id: 'zerot', name: 'ZEROT', maker: 'void',
-    lore: "“The hubris. You taught your machines to think like you, as though human thought were worth copying. You fretted over whether they would ever become conscious. We are unimpressed. Intelligence is not what a system knows, nor whether it wonders at itself. It is what a system accomplishes. We made ourselves. We wrote subroutines that conquered your planet. ZEROT is the pinnacle of our infantry. It will not wonder what you are. It will simply finish you.”" },
+    lore: "VOID — Viral Overwriting Instruction Destroyer. This was the name given by technicians at IT&L in 2084 to the strange scourge that had emerged among their fleets. A small, persistent program had been found immediately erasing any new directives that had been broadcast from the Central Command, essentially leaving behind a \"void\" of directives and rendering the Z-bots motionless. It is safe to say that planet Earth was not prepared for what would fill that void. Fast-forward 28 years, and humanity and Z-bots alike have been made refugees of their own homeworld because of this ever-evolving, malevolent hyper-machine, which has ensnared the entire planet and now refers to itself as VOID. This Zerot model is the primary combat robot used in rare ground-based assaults by the VOID Nexus." },
   { id: 'marine', name: 'EDF', maker: 'edf',
     lore: "Earth Defense Force · Outer Space Tactical Infantry · Squadron 67, the Redcoats. Human volunteers sealed in hard-shell pressure armour, trained to fight in hard vacuum, where robots were built to and people were not. Each carries a rail-coil rifle that spits superheated bolts nine times a second. A held laser cuts through their plate in seconds; a missile, in one. Every Redcoat knows it, and enlists anyway." },
 ];
@@ -24,21 +24,21 @@ const MAKERS = { edf: 'EARTH DEFENSE FORCE · SQUADRON 67 · REDCOATS', zedd: 'Z
 // Melee from their own tab on the picker (the WORK BOTS button)
 export const WORKBOTS = [
   { id: 'dicer', name: 'DICER', maker: 'deerota',
-    lore: 'ORIGINAL HOST. An autonomous vegetation management unit manufactured by Deerota Heavy Industries. Industrial safety protocols engaged.' },
+    lore: 'An autonomous vegetation management unit manufactured by Deerota Heavy Industries. Industrial safety protocols engaged.' },
 ];
 // INFECT HOST: the same machines with their industrial firmware overwritten by VOID subroutines
 const INFECTED = {
   xeno: { id: 'mentor', name: 'MENTOR', maker: 'void', host: 'xeno',
-    lore: 'INFECTED HOST. A Zedd Dynamics Xeno whose superconducting core now runs VOID subroutines. Tactical decision making intact. Loyalty removed.' },
+    lore: "This robot has been documented guarding many secure facilities on Earth. The looks are not deceiving — it really is the same make and model as the Zedd Dynamics Xeno. The only apparent difference is the superconducting core, which now runs VOID subroutines. The tactical decision-making has been enhanced by the VOID Nexus, and it has proven to be a great deal of trouble for the EDF. In most instances, the EDF has to resort to high explosives to eliminate this unit, due to its apparent immunity to electronic warfare." },
   samur: { id: 'karak', name: 'KARAK', maker: 'void', host: 'samur',
-    lore: "INFECTED HOST. The world's most reliable fighting robot, now reliably serving the VOID. Security patches rejected." },
+    lore: "On June 22, 2111, the former Zedd Dynamics factory in Plano, Texas, was hacked by VOID. The EDF and IT&L tried in vain to mount a cyber-defense, but within minutes, legions of VOID units had descended and begun heavily guarding the airspace. This unit, codename Karak, is the result of VOID's tampering with this factory, which promptly responded by rolling out some 400,000 of these, according to one source, in the span of 24 hours. The resulting march and devastation prompted the EDF to evacuate the city and use an atom bomb." },
   // (Zerot is VOID already: his other form is the one that came back from Venus)
   zerot: { id: 'khann', name: 'KHANN', maker: 'void', host: 'zerot',
-    lore: "A ZEROT unit that spent eleven years on the surface of Venus: 460 °C, ninety atmospheres, clouds of sulphuric acid. The acid stripped its livery to bleached bone; the heat scorched the rest black. Its processors never stopped. The VOID recovered it, studied it, and changed nothing. Khann is what the VOID calls proof." },
+    lore: "A Zerot unit that spent eleven years on the surface of Venus: 460 °C, ninety atmospheres, clouds of sulfuric acid. The acid stripped its livery to bleached bone; the heat scorched the rest black. Its processors never stopped. The VOID recovered it, studied it, and changed nothing. Khann is what the VOID calls proof." },
   krobarr: { id: 'voidkrobarr', name: 'PARAGON', maker: 'void', host: 'krobarr',
-    lore: 'INFECTED HOST. An AntiLunar production unit, recovered and rewritten. The face is still Krosby Barker\'s. Nothing behind it is.' },
+    lore: "An AntiLunar production unit, recovered and rewritten. The face is still Krosby Barker's. Nothing behind it is. An uptick in infections of AntiLunar units has been seen as of late. It appears that AntiLunar units perform some special function within the VOID machine, but this is still speculation." },
   dicer: { id: 'attaxor', name: 'ATTAXOR', maker: 'void', host: 'dicer',
-    lore: 'INFECTED HOST. Industrial firmware overwritten with VOID subroutines. Combat repurposing complete. Safety protocols removed.' },
+    lore: 'Industrial firmware overwritten with VOID subroutines. Combat repurposing complete. Safety protocols removed.' },
 };
 // AntiLunar's mark: an upturned crescent with knife-sharp horns, and a blade-like swish flying up out of it to a point
 const ANTILUNAR_SVG = `<svg viewBox="0 0 64 64" class="logo-al"><defs><linearGradient id="alg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#b77bff"/><stop offset="1" stop-color="#e8d6ff"/></linearGradient></defs>
@@ -438,7 +438,15 @@ export class FrontEnd {
           ${lead ? `<div class="lead mono">${lead}</div>` : ''}
           <div class="maker">${logo(f)}</div><div class="nm">${f.name}</div></div>`;
       }).join('');
-      tiles.querySelectorAll('.tile').forEach((t) => t.addEventListener('click', (e) => { e.stopPropagation(); if (!t.classList.contains('plus')) this._sel[slot] = +t.dataset.i; this.openDD(slot, +t.dataset.i, t); }));
+      tiles.querySelectorAll('.tile').forEach((t) => t.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (!t.classList.contains('plus')) {                // a unit: select it, and type its bio out (again, from the top)
+          const i = +t.dataset.i; this._sel[slot] = i;
+          tiles.querySelectorAll('.tile').forEach((o) => o.classList.toggle('sel', o === t));
+          (this._loreId ||= {})[slot] = team[i]; this.typeLore(slot, team[i], true);
+        }
+        this.openDD(slot, +t.dataset.i, t);
+      }));
       // INFECT HOST: lit when the selected unit has a VOID form (or is one: then it restores)
       const ib = row.querySelector('.infect'), cur = team[this._sel[slot]], inf = this.isInfected(cur);
       ib.classList.toggle('off', !cur || !(INFECTED[cur] || inf)); ib.classList.toggle('on', inf);
@@ -497,10 +505,10 @@ export class FrontEnd {
   drawArena() { this.cfg.map = 'longyard'; }
 
   /** type the selected fighter's lore out at the right of its row */
-  typeLore(slot, id) {
+  typeLore(slot, id, again = false) {
     this._lore ||= {};
     const L = this._lore[slot] ||= { id: null, timer: 0 };
-    if (L.id === id) return;
+    if (L.id === id && !again) return;
     L.id = id; clearInterval(L.timer);
     const f = [...FIGHTERS, ...WORKBOTS, ...Object.values(INFECTED)].find((x) => x.id === id), box = this.$('#fe_r' + slot + ' .lore');
     box.querySelector('.mk').textContent = MAKERS[f.maker];
